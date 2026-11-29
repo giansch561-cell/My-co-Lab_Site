@@ -26,13 +26,15 @@ As sessões de trabalho são normalmente de 30 minutos.
 
 ## Reserva editorial
 
-Ter quatro artigos revistos em PT, DE e EN e dois PDFs acabados à data do lançamento. O artigo da primeira frutificação conta para o conteúdo do lançamento. As datas abaixo são a proposta de publicação da reserva.
+Publicar **3 a 5 artigos por semana**. Cada artigo conta como uma publicação e é preparado em PT, DE e EN.
+
+Para lançar com quatro semanas de avanço, ter pelo menos **12 artigos revistos e agendados**. Uma cadência de cinco por semana requer **20 artigos** para as quatro semanas. Ter também dois PDFs acabados à data do lançamento. O artigo da primeira frutificação faz parte dos conteúdos de lançamento.
 
 Guardar cada artigo revisto na administração do Django e usar **Agendar publicação** para definir a data e a hora da Suíça. Os textos de referência ficam no GitHub. [Como agendar artigos](../../django_site/README.md#agendar-artigos).
 
-| Data | Artigo | Guia em PDF |
+| Semana da reserva | Artigos | Guia em PDF |
 |---|---|---|
-| 22 de janeiro | 1 · [Como vive um fungo?](../articles/como-vive-um-fungo.md) (rascunho em PT, DE e EN) | |
-| 29 de janeiro | 2 | 1 |
-| 5 de fevereiro | 3 | |
-| 12 de fevereiro | 4 | 2 |
+| 22 a 28 de janeiro de 2027 | 3 a 5. Primeiro rascunho em PT, DE e EN em 22 de janeiro, [Como vive um fungo?](../articles/como-vive-um-fungo.md) | |
+| 29 de janeiro a 4 de fevereiro | 3 a 5 | 29 de janeiro |
+| 5 a 11 de fevereiro | 3 a 5 | |
+| 12 a 18 de fevereiro | 3 a 5 | 12 de fevereiro |
