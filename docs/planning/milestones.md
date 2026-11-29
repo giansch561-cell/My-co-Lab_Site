@@ -14,7 +14,7 @@
 
 ## Conteúdo em preparação
 
-A [ficha do cogumelo-ostra](../articles/cogumelo-ostra.md) tem texto nos três idiomas e ilustração aprovada. Falta confirmar a apresentação dos dois no site. A seguir, prepara-se a ficha breve do método de cultivo em saco. As sessões de trabalho são normalmente de 30 minutos.
+A [ficha do cogumelo-ostra](../articles/cogumelo-ostra.md) tem texto nos três idiomas e ilustração aprovada. A imagem do cartão já foi carregada. A ficha [Cultivo num saco pronto](../articles/cultivo-num-saco-pronto.md) tem os textos e a ilustração preparados. Falta confirmar a apresentação das fichas nos três idiomas e a ligação entre elas no site. As sessões de trabalho são normalmente de 30 minutos.
 
 ## Reserva editorial
 
