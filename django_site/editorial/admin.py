@@ -1,6 +1,6 @@
 from django.contrib import admin
 
-from .models import Artigo, Cogumelo, Fonte, GuiaGrowBox, MetodoCultivo, Pagina, Timelapse
+from .models import Artigo, Cogumelo, EtapaArtigo, Fonte, GuiaGrowBox, MetodoCultivo, Pagina, Timelapse
 
 
 class AdminComTraducoes(admin.ModelAdmin):
@@ -33,6 +33,17 @@ class FichaAdmin(AdminComTraducoes):
     prepopulated_fields = {"slug": ("titulo",)}
 
 
-admin.site.register([Artigo, Cogumelo, MetodoCultivo, GuiaGrowBox], FichaAdmin)
+class EtapaArtigoInline(admin.StackedInline):
+    model = EtapaArtigo
+    extra = 0
+    fields = ("dia", "data", "imagem", "legenda", "legenda_de", "legenda_en")
+
+
+@admin.register(Artigo)
+class ArtigoAdmin(FichaAdmin):
+    inlines = (EtapaArtigoInline,)
+
+
+admin.site.register([Cogumelo, MetodoCultivo, GuiaGrowBox], FichaAdmin)
 admin.site.register(Fonte)
 admin.site.register(Timelapse, AdminComTraducoes)

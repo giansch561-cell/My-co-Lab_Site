@@ -90,9 +90,28 @@ class Artigo(Ficha):
     texto = models.TextField(blank=True)
     texto_de = models.TextField("texto — alemão", blank=True)
     texto_en = models.TextField("texto — inglês", blank=True)
+    timelapse = models.ForeignKey("Timelapse", on_delete=models.SET_NULL, null=True, blank=True)
 
     def get_absolute_url(self):
         return reverse("editorial:artigo", kwargs={"slug": self.slug})
+
+
+class EtapaArtigo(models.Model):
+    artigo = models.ForeignKey(Artigo, on_delete=models.CASCADE, related_name="etapas")
+    dia = models.PositiveSmallIntegerField("dia do cultivo")
+    data = models.DateField("data da fotografia", blank=True, null=True)
+    imagem = models.ImageField("fotografia", upload_to="etapas/")
+    legenda = models.CharField(max_length=240)
+    legenda_de = models.CharField("legenda — alemão", max_length=240, blank=True)
+    legenda_en = models.CharField("legenda — inglês", max_length=240, blank=True)
+
+    class Meta:
+        ordering = ("dia", "pk")
+        verbose_name = "etapa do cultivo"
+        verbose_name_plural = "etapas do cultivo"
+
+    def __str__(self):
+        return f"{self.artigo} · Dia {self.dia}"
 
 
 class GuiaPago(Ficha):

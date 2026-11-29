@@ -126,3 +126,10 @@ class CatalogoView(ListView):
 class FichaView(DetailView):
     template_name = "editorial/ficha.html"
     context_object_name = "ficha"
+
+
+class ArtigoView(FichaView):
+    def get_context_data(self, **kwargs):
+        contexto = super().get_context_data(**kwargs)
+        contexto["etapas"] = self.object.etapas.all()
+        return contexto

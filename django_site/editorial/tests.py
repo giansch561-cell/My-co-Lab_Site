@@ -1,4 +1,4 @@
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 import os
 from pathlib import Path
 import sqlite3
@@ -9,7 +9,7 @@ from django.test import TestCase
 from PIL import Image
 
 from .live import registar_fotografia
-from .models import Artigo, Cogumelo, GuiaGrowBox, MetodoCultivo, Pagina, Timelapse
+from .models import Artigo, Cogumelo, EtapaArtigo, GuiaGrowBox, MetodoCultivo, Pagina, Timelapse
 
 
 class IdiomasTest(TestCase):
@@ -65,7 +65,50 @@ class IdiomasTest(TestCase):
         ingles = self.client.get("/en/a-volta-dos-cogumelos/primeiro-artigo/")
         self.assertContains(ingles, "<h1>O primeiro artigo</h1>")
         self.assertContains(ingles, "English text.")
+        self.assertNotContains(ingles, 'id="titulo-evolucao"')
         self.assertContains(self.client.get("/en/sobre/"), "The story in English.")
+
+    def test_artigo_ordena_etapas_e_mostra_legendas_e_video_no_idioma(self):
+        timelapse = Timelapse.objects.create(
+            titulo="Primeira frutificação",
+            video="videos/pt.mp4",
+            video_de="videos/de.mp4",
+            video_en="videos/en.mp4",
+        )
+        artigo = Artigo.objects.create(
+            titulo="Primeira experiência",
+            slug="primeira-experiencia",
+            publicado=True,
+            imagem="fichas/colheita.jpg",
+            timelapse=timelapse,
+        )
+        EtapaArtigo.objects.create(
+            artigo=artigo, dia=14, data=date(2026, 11, 21), imagem="etapas/colheita.jpg",
+            legenda="Antes da colheita.",
+        )
+        EtapaArtigo.objects.create(
+            artigo=artigo, dia=0, data=date(2026, 11, 7), imagem="etapas/bloco.jpg",
+            legenda="O bloco na MycoBox.",
+            legenda_de="Der Zuchtblock in der MycoBox.",
+            legenda_en="The grow block inside the MycoBox.",
+        )
+        for prefixo, dia, legenda, video in (
+            ("", "Dia 0", "O bloco na MycoBox.", "pt"),
+            ("/de", "Tag 0", "Der Zuchtblock in der MycoBox.", "de"),
+            ("/en", "Day 0", "The grow block inside the MycoBox.", "en"),
+        ):
+            with self.subTest(prefixo=prefixo):
+                resposta = self.client.get(f"{prefixo}/a-volta-dos-cogumelos/primeira-experiencia/")
+                self.assertContains(resposta, 'class="abertura-imagem imagem-integral"')
+                self.assertContains(resposta, f"<strong>{dia}</strong>")
+                self.assertContains(resposta, legenda, count=1)
+                self.assertContains(resposta, '<time datetime="2026-11-07">')
+                html = resposta.content.decode()
+                fotos_e_video = [
+                    html.index(f'src="/media/{caminho}"')
+                    for caminho in ("etapas/bloco.jpg", "etapas/colheita.jpg", f"videos/{video}.mp4")
+                ]
+                self.assertEqual(fotos_e_video, sorted(fotos_e_video))
 
     def test_painel_expoe_campos_de_traducao(self):
         utilizador = get_user_model().objects.create_superuser("editor")
@@ -80,6 +123,9 @@ class IdiomasTest(TestCase):
                 pagina = self.client.get(f"/admin/editorial/{modelo}/add/")
                 self.assertContains(pagina, f'name="{campo}_de"')
                 self.assertContains(pagina, f'name="{campo}_en"')
+        artigo = self.client.get("/admin/editorial/artigo/add/")
+        self.assertContains(artigo, 'name="timelapse"')
+        self.assertContains(artigo, 'name="etapas-__prefix__-legenda_de"')
 
     def test_sobre_mostra_o_texto_na_coluna_do_titulo_ao_lado_da_imagem(self):
         Pagina.objects.create(

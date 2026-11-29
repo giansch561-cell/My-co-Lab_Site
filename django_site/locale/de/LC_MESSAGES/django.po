@@ -218,3 +218,10 @@ msgstr ""
 
 msgid "Ilustração de uma GrowBox com cogumelos-ostra, câmara e sensor."
 msgstr "Illustration einer GrowBox mit Austernpilzen, Kamera und Sensor."
+
+msgid "Evolução do cultivo"
+msgstr "Wachstum in Bildern"
+
+#, python-format
+msgid "Dia %(dia)s"
+msgstr "Tag %(dia)s"

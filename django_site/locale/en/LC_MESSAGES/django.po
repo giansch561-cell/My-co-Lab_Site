@@ -217,3 +217,10 @@ msgstr ""
 msgid "Ilustração de uma GrowBox com cogumelos-ostra, câmara e sensor."
 msgstr ""
 "Illustration of a GrowBox with oyster mushrooms, a camera and a sensor."
+
+msgid "Evolução do cultivo"
+msgstr "Growth in pictures"
+
+#, python-format
+msgid "Dia %(dia)s"
+msgstr "Day %(dia)s"

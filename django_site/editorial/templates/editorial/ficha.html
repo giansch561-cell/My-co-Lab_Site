@@ -11,12 +11,34 @@
                 {% endwith %}
             </div>
             {% if ficha.imagem %}
-                <img class="abertura-imagem" src="{{ ficha.imagem.url }}" alt="{{ ficha|texto_localizado:'imagem_alt' }}">
+                <img class="abertura-imagem{% if etapas %} imagem-integral{% endif %}" src="{{ ficha.imagem.url }}" alt="{{ ficha|texto_localizado:'imagem_alt' }}">
             {% endif %}
         </div>
         {% with texto=ficha|texto_localizado:"texto" %}
             {% if texto %}<div class="leitura">{{ texto|linebreaks }}</div>{% endif %}
         {% endwith %}
+        {% if etapas %}
+            <section class="evolucao-cultivo" aria-labelledby="titulo-evolucao">
+                <h2 id="titulo-evolucao">{% translate "Evolução do cultivo" %}</h2>
+                <ol class="grelha">
+                    {% for etapa in etapas %}
+                        <li>
+                            <figure>
+                                <img src="{{ etapa.imagem.url }}" alt="" loading="lazy" decoding="async">
+                                <figcaption>
+                                    <strong>{% blocktranslate with dia=etapa.dia %}Dia {{ dia }}{% endblocktranslate %}</strong>
+                                    {% if etapa.data %}<time datetime="{{ etapa.data|date:'Y-m-d' }}">{{ etapa.data|date:"DATE_FORMAT" }}</time>{% endif %}
+                                    <p>{{ etapa|texto_localizado:"legenda" }}</p>
+                                </figcaption>
+                            </figure>
+                        </li>
+                    {% endfor %}
+                </ol>
+            </section>
+        {% endif %}
+        {% if ficha.timelapse %}
+            {% include 'editorial/timelapse_video.html' with titulo=ficha.timelapse|texto_localizado:"titulo" video=ficha.timelapse.video_localizado only %}
+        {% endif %}
         {% if secao == 'cogumelos' and ficha.metodo_cultivo.publicado %}
             <p class="ligacao-secao">
                 <a href="{{ ficha.metodo_cultivo.get_absolute_url }}">{% translate "Aprender a cultivar" %}</a>

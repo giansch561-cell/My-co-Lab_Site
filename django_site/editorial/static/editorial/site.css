@@ -187,6 +187,10 @@ h2 {
     object-fit: cover;
 }
 
+.imagem-integral {
+    aspect-ratio: auto;
+}
+
 .introducao {
     max-width: 54ch;
     font-size: clamp(1rem, 1.5vw, 1.4rem);
@@ -325,6 +329,27 @@ h2 {
 
 .colheita {
     max-width: 58rem;
+}
+
+.evolucao-cultivo {
+    margin-top: 2rem;
+}
+
+.evolucao-cultivo figure {
+    margin: 0;
+}
+
+.evolucao-cultivo figcaption {
+    padding-top: .65rem;
+}
+
+.evolucao-cultivo time {
+    display: block;
+    font-size: .9rem;
+}
+
+.evolucao-cultivo figcaption p {
+    margin-bottom: 0;
 }
 
 .live-painel {
