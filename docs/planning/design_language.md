@@ -64,27 +64,27 @@ Elementos visuais que representam a identidade do projeto:
 
 ## Fundo principal
 
-Preto carvão.
+Marfim (`#f8f3e8`).
 
 ## Fundo secundário
 
-Cinzento muito escuro.
+Bege claro (`#eee7d9`) na área das imagens.
 
 ## Cor principal
 
-Verde musgo.
+Verde musgo (`#4c5e43`).
 
 ## Cor de destaque
 
-Dourado envelhecido ou cobre.
+Ocre (`#c5a369`).
 
 ## Texto principal
 
-Branco suave.
+Castanho escuro (`#413932`).
 
 ## Texto secundário
 
-Cinzento claro.
+Verde musgo escuro (`#37472f`) nos elementos de navegação em destaque.
 
 Todas as cores devem ter acabamento mate e evitar tons demasiado saturados.
 
@@ -138,6 +138,12 @@ Prioridade para:
 * Madeira
 * Laboratório
 * Equipamento científico
+
+## Ilustrações das fichas de cogumelos
+
+Usa-se uma ilustração naturalista em aguarela suave, com fundo marfim, composição horizontal em 3:2 e espaço à volta da espécie. Representam-se as formas e cores características de exemplares bem desenvolvidos, com um elemento do habitat quando fizer sentido. A imagem fica sem texto para servir as três versões do site.
+
+A referência aprovada é a [ilustração do cogumelo-ostra num tronco](../images/cogumelo-ostra.webp). No Django, o campo **Esboço do catálogo** define a imagem do cartão e **Imagem** define a da ficha individual. As fotografias próprias documentam as experiências da MycoBox.
 * Cultivos
 
 Evitar imagens artificiais ou demasiado editadas.

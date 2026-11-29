@@ -31,7 +31,8 @@ Abre `http://127.0.0.1:8000/` para ver o site e
   textos e a imagem incluídos no site.
 - **Artigos, Cogumelos, Métodos de cultivo e Guias GrowBox.** Cria as fichas como rascunho.
   Marca **Publicado** quando estiverem prontas. Nos cogumelos, o esboço aparece
-  no catálogo e a fotografia na ficha individual.
+  no catálogo e a imagem na ficha individual. Consulta a
+  [referência visual das fichas](../docs/planning/design_language.md#ilustrações-das-fichas-de-cogumelos).
 - **Cultivo e GrowBox.** Acrescenta o preço e a ligação de compra quando o PDF estiver
   disponível. A ligação é apresentada quando ambos estiverem preenchidos.
 - **Fontes.** Acrescenta as referências usadas. Aparecem na Bibliografia.

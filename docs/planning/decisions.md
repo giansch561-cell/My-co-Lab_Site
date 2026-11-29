@@ -81,3 +81,11 @@ O projeto será desenvolvido por milestones, mantendo apenas um milestone ativo 
 ### Motivo
 
 Facilitar a organização, manter o foco e permitir acompanhar claramente a evolução do projeto.
+
+## Decisões editoriais de novembro de 2026
+
+- Preparar em conjunto os títulos, resumos, textos, legendas e textos alternativos de cada conteúdo em português, alemão e inglês. Conferir as três versões antes de fechar o conteúdo.
+- Escrever os textos informativos em tom impessoal, com formulações como «encontra-se» e «observa-se» em português. Manter a história pessoal em «Como tudo começou».
+- Manter a informação gratuita curta e acessível a quem começa. Usar a Bibliografia para registar as fontes consultadas e os guias para desenvolver os métodos em detalhe.
+- Usar a [ficha do cogumelo-ostra](../articles/cogumelo-ostra.md) como referência de formato e [estilo das ilustrações](design_language.md#ilustrações-das-fichas-de-cogumelos).
+- Registar as decisões e as ideias do projeto no repositório à medida que se discutem. [Ideias](ideas.md) · [Marcos e calendário](milestones.md).

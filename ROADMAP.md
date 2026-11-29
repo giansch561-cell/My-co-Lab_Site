@@ -1,5 +1,7 @@
 # My-Co-Lab Roadmap
 
+O [plano de publicação de 15 de janeiro de 2027](docs/planning/milestones.md) reúne os marcos atuais. Abaixo fica o plano inicial do projeto.
+
 ## Visão
 
 Criar uma plataforma de referência sobre cogumelos que reúna informação científica, documentação prática, experiências próprias e conteúdos educativos, tornando-se uma fonte de conhecimento acessível para qualquer pessoa interessada no mundo dos fungos.

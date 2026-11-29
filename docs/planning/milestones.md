@@ -1,0 +1,28 @@
+# Até à publicação do My-co-Lab
+
+**Data prevista** — 15 de janeiro de 2027
+
+**Estado a 29 de novembro de 2026** — 3 de 7 marcos concluídos
+
+- [x] Definir a estrutura, a navegação e a identidade visual.
+- [x] Ter a prévia em Django a funcionar no Raspberry Pi em PT, DE e EN.
+- [x] Verificar o [artigo da primeira frutificação](../articles/primeira-frutificacao-cogumelo-ostra.md) com fotografias, legendas e timelapse nos três idiomas.
+- [ ] Fechar os conteúdos de lançamento e a reserva editorial do primeiro mês. Ligar o artigo à ficha do cogumelo-ostra e ao método de cultivo em saco.
+- [ ] Preparar domínio, alojamento, HTTPS e cópias da base de dados e dos ficheiros carregados.
+- [ ] Testar fora de casa, no telemóvel e nos três idiomas com alguns conhecidos.
+- [ ] Publicar e divulgar a primeira versão.
+
+## Conteúdo em preparação
+
+A [ficha do cogumelo-ostra](../articles/cogumelo-ostra.md) tem texto nos três idiomas e ilustração aprovada. Falta confirmar a apresentação dos dois no site. A seguir, prepara-se a ficha breve do método de cultivo em saco. As sessões de trabalho são normalmente de 30 minutos.
+
+## Reserva editorial
+
+Ter quatro artigos revistos em PT, DE e EN e dois PDFs acabados à data do lançamento. O artigo da primeira frutificação conta para o conteúdo do lançamento. As datas abaixo são a proposta de publicação da reserva.
+
+| Data | Artigo | Guia em PDF |
+|---|---|---|
+| 22 de janeiro | 1 | |
+| 29 de janeiro | 2 | 1 |
+| 5 de fevereiro | 3 | |
+| 12 de fevereiro | 4 | 2 |
