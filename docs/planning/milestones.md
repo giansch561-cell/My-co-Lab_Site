@@ -16,7 +16,9 @@
 
 O percurso da [primeira frutificação](../articles/primeira-frutificacao-cogumelo-ostra.md) à ficha [Cogumelo-ostra](../articles/cogumelo-ostra.md) e ao método [Cultivo num saco pronto](../articles/cultivo-num-saco-pronto.md) está ligado na prévia.
 
-Próximo trabalho na Bibliografia. Inserir as primeiras fontes já usadas nas fichas. [Royal Botanic Gardens, Kew · Oyster](https://growwild.kew.org/plants/oyster) · [Fine Funghi · Pilzbox](https://biopilz.ch/produkte/pilzbox/).
+As primeiras fontes das fichas já estão na Bibliografia da prévia. [Royal Botanic Gardens, Kew · Oyster](https://growwild.kew.org/plants/oyster) · [Fine Funghi · Pilzbox](https://biopilz.ch/produkte/pilzbox/).
+
+A migração `0009_livros_da_bibliografia` acrescenta os sete livros do catálogo editorial. O autor e a edição do «Pilzführer» ficam por confirmar no exemplar.
 
 As sessões de trabalho são normalmente de 30 minutos.
 
