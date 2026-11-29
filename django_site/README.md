@@ -105,6 +105,11 @@ O arranque manual faz a primeira verificação. Se alguma semana estiver abaixo
 de três artigos, confirma a chegada do aviso ao Gmail. Para ver o resultado do
 envio, usa `sudo journalctl -u mycolab-reserva-editorial.service -n 20`.
 
+Para usar TLS desde o início da ligação, configura `MYCOLAB_SMTP_PORT=465`,
+`MYCOLAB_SMTP_TLS=0` e `MYCOLAB_SMTP_SSL=1` em `/etc/mycolab/reserva-editorial.env`.
+Para usar STARTTLS, configura `MYCOLAB_SMTP_PORT=587`, `MYCOLAB_SMTP_TLS=1` e
+`MYCOLAB_SMTP_SSL=0`. O serviço carrega esses valores no próximo arranque.
+
 A primeira semana começa a 22 de janeiro de 2027. Se o calendário editorial
 mudar, atualiza `MYCOLAB_RESERVA_INICIO` no ficheiro de configuração do serviço.
 

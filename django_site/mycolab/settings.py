@@ -96,6 +96,7 @@ MYCOLAB_AVISOS_EMAIL = os.environ.get("MYCOLAB_AVISOS_EMAIL", "")
 EMAIL_HOST = os.environ.get("MYCOLAB_SMTP_HOST", "localhost")
 EMAIL_PORT = int(os.environ.get("MYCOLAB_SMTP_PORT", "25"))
 EMAIL_USE_TLS = os.environ.get("MYCOLAB_SMTP_TLS", "0") == "1"
+EMAIL_USE_SSL = os.environ.get("MYCOLAB_SMTP_SSL", "0") == "1"
 EMAIL_HOST_USER = MYCOLAB_AVISOS_EMAIL
 EMAIL_TIMEOUT = 20
 DEFAULT_FROM_EMAIL = EMAIL_HOST_USER or "webmaster@localhost"
