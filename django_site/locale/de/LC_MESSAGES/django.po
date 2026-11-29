@@ -225,3 +225,6 @@ msgstr "Wachstum in Bildern"
 #, python-format
 msgid "Dia %(dia)s"
 msgstr "Tag %(dia)s"
+
+msgid "Ver ficha do cogumelo"
+msgstr "Zum Pilzporträt"

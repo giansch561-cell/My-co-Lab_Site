@@ -224,3 +224,6 @@ msgstr "Growth in pictures"
 #, python-format
 msgid "Dia %(dia)s"
 msgstr "Day %(dia)s"
+
+msgid "Ver ficha do cogumelo"
+msgstr "View mushroom profile"

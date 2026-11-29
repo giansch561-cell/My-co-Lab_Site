@@ -39,7 +39,11 @@
         {% if ficha.timelapse %}
             {% include 'editorial/timelapse_video.html' with titulo=ficha.timelapse|texto_localizado:"titulo" video=ficha.timelapse.video_localizado only %}
         {% endif %}
-        {% if secao == 'cogumelos' and ficha.metodo_cultivo.publicado %}
+        {% if secao == 'artigos' and ficha.cogumelo.publicado %}
+            <p class="ligacao-secao">
+                <a href="{{ ficha.cogumelo.get_absolute_url }}">{% translate "Ver ficha do cogumelo" %}</a>
+            </p>
+        {% elif secao == 'cogumelos' and ficha.metodo_cultivo.publicado %}
             <p class="ligacao-secao">
                 <a href="{{ ficha.metodo_cultivo.get_absolute_url }}">{% translate "Aprender a cultivar" %}</a>
             </p>

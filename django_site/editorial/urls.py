@@ -37,7 +37,10 @@ urlpatterns = [
     ),
     path(
         "a-volta-dos-cogumelos/<slug:slug>/",
-        views.ArtigoView.as_view(queryset=artigos.select_related("timelapse"), extra_context={"secao": "artigos"}),
+        views.ArtigoView.as_view(
+            queryset=artigos.select_related("timelapse", "cogumelo"),
+            extra_context={"secao": "artigos"},
+        ),
         name="artigo",
     ),
     path(

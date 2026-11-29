@@ -91,6 +91,14 @@ class Artigo(Ficha):
     texto_de = models.TextField("texto — alemão", blank=True)
     texto_en = models.TextField("texto — inglês", blank=True)
     timelapse = models.ForeignKey("Timelapse", on_delete=models.SET_NULL, null=True, blank=True)
+    cogumelo = models.ForeignKey(
+        "Cogumelo",
+        verbose_name="ficha do cogumelo",
+        on_delete=models.SET_NULL,
+        null=True,
+        blank=True,
+        related_name="artigos",
+    )
 
     def get_absolute_url(self):
         return reverse("editorial:artigo", kwargs={"slug": self.slug})

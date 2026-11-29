@@ -110,6 +110,33 @@ class IdiomasTest(TestCase):
                 ]
                 self.assertEqual(fotos_e_video, sorted(fotos_e_video))
 
+    def test_percurso_do_artigo_ao_metodo_mantem_o_idioma(self):
+        metodo = MetodoCultivo.objects.create(titulo="Cultivo em saco", slug="cultivo-em-saco", publicado=True)
+        cogumelo = Cogumelo.objects.create(
+            titulo="Cogumelo-ostra", slug="cogumelo-ostra", publicado=True, metodo_cultivo=metodo,
+        )
+        Artigo.objects.create(
+            titulo="Primeira colheita", slug="primeira-colheita", publicado=True, cogumelo=cogumelo,
+        )
+
+        for prefixo, rotulo in (
+            ("", "Ver ficha do cogumelo"),
+            ("/de", "Zum Pilzporträt"),
+            ("/en", "View mushroom profile"),
+        ):
+            with self.subTest(prefixo=prefixo):
+                destino = f"{prefixo}/cogumelos/cogumelo-ostra/"
+                artigo = self.client.get(f"{prefixo}/a-volta-dos-cogumelos/primeira-colheita/")
+                self.assertContains(artigo, f'<a href="{destino}">{rotulo}</a>')
+                ficha = self.client.get(destino)
+                self.assertContains(ficha, f'href="{prefixo}/cultivo/cultivo-em-saco/"')
+                self.assertEqual(self.client.get(f"{prefixo}/cultivo/cultivo-em-saco/").status_code, 200)
+
+        cogumelo.publicado = False
+        cogumelo.save()
+        artigo = self.client.get("/a-volta-dos-cogumelos/primeira-colheita/")
+        self.assertNotContains(artigo, 'href="/cogumelos/cogumelo-ostra/"')
+
     def test_painel_expoe_campos_de_traducao(self):
         utilizador = get_user_model().objects.create_superuser("editor")
         self.client.force_login(utilizador)
@@ -125,6 +152,7 @@ class IdiomasTest(TestCase):
                 self.assertContains(pagina, f'name="{campo}_en"')
         artigo = self.client.get("/admin/editorial/artigo/add/")
         self.assertContains(artigo, 'name="timelapse"')
+        self.assertContains(artigo, 'name="cogumelo"')
         self.assertContains(artigo, 'name="etapas-__prefix__-legenda_de"')
 
     def test_sobre_mostra_o_texto_na_coluna_do_titulo_ao_lado_da_imagem(self):
