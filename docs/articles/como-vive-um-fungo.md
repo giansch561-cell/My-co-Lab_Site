@@ -2,7 +2,7 @@
 
 Identificador no endereço `como-vive-um-fungo`.
 
-Rascunho para **À volta dos cogumelos**. Primeiro artigo da reserva editorial, com publicação proposta para 22 de janeiro de 2027.
+Cópia editorial do primeiro artigo da reserva, na secção **À volta dos cogumelos**. Agendamento confirmado para 22 de janeiro de 2027 às 09h00, hora da Suíça.
 
 ## Português
 

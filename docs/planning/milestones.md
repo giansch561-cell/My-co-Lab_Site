@@ -30,11 +30,13 @@ Publicar **3 a 5 artigos por semana**. Cada artigo conta como uma publicação e
 
 Para lançar com quatro semanas de avanço, ter pelo menos **12 artigos revistos e agendados**. Uma cadência de cinco por semana requer **20 artigos** para as quatro semanas. Ter também dois PDFs acabados à data do lançamento. O artigo da primeira frutificação faz parte dos conteúdos de lançamento.
 
+Depois de agendar os 12 artigos da reserva mínima, começar o primeiro guia em PDF pago, **Cultivar cogumelos-ostra num saco pronto**. [Notas para o guia](ideas.md#guia-de-cultivo-de-cogumelo-ostra-num-saco-pronto).
+
 Guardar cada artigo revisto na administração do Django e usar **Agendar publicação** para definir a data e a hora da Suíça. Os textos de referência ficam no GitHub. [Como agendar artigos](../../django_site/README.md#agendar-artigos).
 
 | Semana da reserva | Artigos | Guia em PDF |
 |---|---|---|
-| 22 a 28 de janeiro de 2027 | 3 a 5. [Como vive um fungo?](../articles/como-vive-um-fungo.md) tem os textos em PT, DE e EN. Próximo trabalho: guardá-lo no Django e agendar para dia 22 às 09h00, hora da Suíça. | |
+| 22 a 28 de janeiro de 2027 | 3 a 5. [Como vive um fungo?](../articles/como-vive-um-fungo.md) agendado para dia 22 às 09h00. [O que são os primórdios?](../articles/o-que-sao-os-primordios.md) em rascunho nos três idiomas para dia 25 às 09h00. Horas da Suíça. | |
 | 29 de janeiro a 4 de fevereiro | 3 a 5 | 29 de janeiro |
 | 5 a 11 de fevereiro | 3 a 5 | |
 | 12 a 18 de fevereiro | 3 a 5 | 12 de fevereiro |
