@@ -8,3 +8,9 @@
 - Desenvolver guias para vários métodos de cultivo e para a montagem dos componentes da GrowBox. Avaliar a venda de componentes e da caixa completa depois de validar a procura.
 
 A loja e a biblioteca pessoal estão previstas para depois da primeira publicação do site.
+
+## Guia de cultivo de cogumelo-ostra num saco pronto
+
+Ideia em discussão. Usar a sequência de preparação, cuidados, crescimento e colheita da Pilzbox como ponto de partida para um guia próprio. A ficha gratuita apresenta o método em poucas frases. O PDF pode acrescentar fotografias das fases do cultivo na MycoBox, sinais a observar, cuidados do dia a dia e uma lista de verificação.
+
+As instruções para a abertura, a frequência de rega e a eventual segunda colheita devem ser associadas ao kit que as recomenda. As fotografias do My-co-Lab mostram a experiência na MycoBox. A segunda colheita pode entrar como opção do fabricante, com indicação do que foi efetivamente testado. Redigir o guia com linguagem e imagens próprias. [Fine Funghi · Manual da Pilzbox](https://biopilz.ch/de/pilzbox-2.html) · [Instituto Federal Suíço da Propriedade Intelectual · Direitos de autor](https://www.ige.ch/en/protecting-your-ip/copyright/protecting-a-work).
