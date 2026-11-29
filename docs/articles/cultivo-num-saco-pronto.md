@@ -14,4 +14,4 @@ Método introdutório da secção **Cultivo**. Texto e imagem preparados a 29 de
 
 Quando a ficha do método estiver publicada, seleciona **Cultivo num saco pronto** no campo **Método de cultivo** da ficha **Cogumelo-ostra**. A ligação «Aprender a cultivar» abre o método na língua selecionada.
 
-**Fontes** — [Fine Funghi · Pilzbox](https://biopilz.ch/de/pilzbox-2.html) e [Myceliumshop · Instruções dos kits de cultivo](https://myceliumshop.ch/de/categorie-produit/guide-de-culture/mode-demploi/).
+**Fontes** — [Fine Funghi · Pilzbox](https://biopilz.ch/produkte/pilzbox/) e [Myceliumshop · Instruções dos kits de cultivo](https://myceliumshop.ch/de/categorie-produit/guide-de-culture/mode-demploi/).

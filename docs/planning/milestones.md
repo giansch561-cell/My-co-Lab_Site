@@ -7,14 +7,18 @@
 - [x] Definir a estrutura, a navegação e a identidade visual.
 - [x] Ter a prévia em Django a funcionar no Raspberry Pi em PT, DE e EN.
 - [x] Verificar o [artigo da primeira frutificação](../articles/primeira-frutificacao-cogumelo-ostra.md) com fotografias, legendas e timelapse nos três idiomas.
-- [ ] Fechar os conteúdos de lançamento e a reserva editorial do primeiro mês. Ligar o artigo à ficha do cogumelo-ostra e ao método de cultivo em saco.
+- [ ] Fechar os conteúdos de lançamento e a reserva editorial do primeiro mês.
 - [ ] Preparar domínio, alojamento, HTTPS e cópias da base de dados e dos ficheiros carregados.
 - [ ] Testar fora de casa, no telemóvel e nos três idiomas com alguns conhecidos.
 - [ ] Publicar e divulgar a primeira versão.
 
 ## Conteúdo em preparação
 
-As fichas [Cogumelo-ostra](../articles/cogumelo-ostra.md) e [Cultivo num saco pronto](../articles/cultivo-num-saco-pronto.md) estão publicadas nos três idiomas e ligadas entre si na prévia. Depois de atualizar o Django, falta escolher **Cogumelo-ostra** no campo **Ficha do cogumelo** do artigo da primeira frutificação e confirmar o percurso completo na prévia. As sessões de trabalho são normalmente de 30 minutos.
+O percurso da [primeira frutificação](../articles/primeira-frutificacao-cogumelo-ostra.md) à ficha [Cogumelo-ostra](../articles/cogumelo-ostra.md) e ao método [Cultivo num saco pronto](../articles/cultivo-num-saco-pronto.md) está ligado na prévia.
+
+Próximo trabalho na Bibliografia. Inserir as primeiras fontes já usadas nas fichas. [Royal Botanic Gardens, Kew · Oyster](https://growwild.kew.org/plants/oyster) · [Fine Funghi · Pilzbox](https://biopilz.ch/produkte/pilzbox/).
+
+As sessões de trabalho são normalmente de 30 minutos.
 
 ## Reserva editorial
 
