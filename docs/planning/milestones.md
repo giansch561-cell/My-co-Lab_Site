@@ -12,6 +12,25 @@
 - [ ] Testar fora de casa, no telemóvel e nos três idiomas com alguns conhecidos.
 - [ ] Publicar e divulgar a primeira versão.
 
+## Plano de ação até ao lançamento
+
+**Uma prioridade de cada vez.** Em cada sessão de 30 a 45 minutos, trabalhar no próximo resultado da etapa em curso. Antes de fechar a sessão, registar o que foi concluído e o próximo passo. Confirmar o resultado antes de passar à etapa seguinte.
+
+| Período | Prioridade | Resultado a confirmar |
+|---|---|---|
+| 30 de novembro a 6 de dezembro de 2026 | Primeira semana da reserva editorial | Agendar «O que são os primórdios?» para 25 de janeiro às 09h00, fechar a primeira semana de publicação com três artigos e chegar a quatro artigos agendados no total. |
+| 7 a 13 de dezembro | Continuar a reserva editorial | Oito artigos revistos e agendados, cada um em PT, DE e EN. |
+| 14 a 20 de dezembro | Fechar a reserva editorial | Doze artigos agendados, com pelo menos três em cada uma das quatro semanas da reserva. |
+| 21 a 27 de dezembro | Primeiro PDF pago | Rever «Cultivar cogumelos-ostra num saco pronto», da abertura à primeira colheita, com imagens próprias e uma folha de acompanhamento. Confirmar que a versão final abre no telemóvel. |
+| 28 de dezembro a 3 de janeiro de 2027 | Preparar a publicação | Ter domínio, alojamento e HTTPS preparados. Fazer uma cópia da base de dados e dos ficheiros carregados e confirmar que se podem recuperar. |
+| 4 a 10 de janeiro | Segundo PDF pago | Escolher o tema a partir do material mais adiantado e rever a versão para a data prevista na reserva. |
+| 11 a 14 de janeiro | Testar a versão de lançamento | Com alguns conhecidos, abrir o site fora da rede de casa e no telemóvel. Testar PT, DE e EN, ligações, imagens, vídeos e a publicação agendada. Corrigir os problemas que impedem a publicação. |
+| 15 de janeiro | Publicar | Abrir o endereço público num telemóvel fora da rede de casa e confirmar que a página inicial e os conteúdos de lançamento estão acessíveis. |
+
+As metas de quatro, oito e doze artigos são pontos de revisão. Se a prévia por HTTPS ainda não estiver pronta a 3 de janeiro, dar prioridade à publicação na semana seguinte e decidir em conjunto a nova data do segundo PDF.
+
+Registar novas ideias na [lista de retoma](ideas.md). Os avisos por e-mail têm um ponto de retoma no fim deste plano. A loja completa, a área privada, o vídeo promocional e alterações à GrowBox podem ser tratados em sessões próprias depois do lançamento.
+
 ## Conteúdo em preparação
 
 O percurso da [primeira frutificação](../articles/primeira-frutificacao-cogumelo-ostra.md) à ficha [Cogumelo-ostra](../articles/cogumelo-ostra.md) e ao método [Cultivo num saco pronto](../articles/cultivo-num-saco-pronto.md) está ligado na prévia.
