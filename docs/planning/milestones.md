@@ -34,7 +34,7 @@ Guardar cada artigo revisto na administração do Django e usar **Agendar public
 
 | Semana da reserva | Artigos | Guia em PDF |
 |---|---|---|
-| 22 a 28 de janeiro de 2027 | 3 a 5. [Como vive um fungo?](../articles/como-vive-um-fungo.md) previsto para dia 22, com rascunho em PT, DE e EN | |
+| 22 a 28 de janeiro de 2027 | 3 a 5. [Como vive um fungo?](../articles/como-vive-um-fungo.md) tem os textos em PT, DE e EN. Próximo trabalho: guardá-lo no Django e agendar para dia 22 às 09h00, hora da Suíça. | |
 | 29 de janeiro a 4 de fevereiro | 3 a 5 | 29 de janeiro |
 | 5 a 11 de fevereiro | 3 a 5 | |
 | 12 a 18 de fevereiro | 3 a 5 | 12 de fevereiro |
@@ -42,4 +42,4 @@ Guardar cada artigo revisto na administração do Django e usar **Agendar public
 ### Aviso de falta de artigos
 
 - [x] Preparar a verificação diária das quatro semanas da reserva, com um mínimo de três artigos por semana. Cada artigo conta uma vez para os três idiomas. Na semana em curso, somam-se os artigos já publicados e os agendados.
-- [ ] Ativar no Raspberry Pi o aviso por e-mail e confirmar a entrega. O aviso indica as datas de cada semana abaixo do mínimo e o número de artigos em falta. [Configurar os avisos](../../django_site/README.md#avisos-por-e-mail-da-reserva-editorial).
+- [ ] Ativação do aviso por e-mail em pausa. A verificação da reserva funciona no Raspberry Pi. Para retomar, ativar a verificação em dois passos na conta Gmail do projeto, criar a palavra-passe de aplicação e confirmar a entrega do primeiro aviso. [Configurar os avisos](../../django_site/README.md#avisos-por-e-mail-da-reserva-editorial).
