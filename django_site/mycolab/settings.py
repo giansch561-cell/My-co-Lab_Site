@@ -90,4 +90,19 @@ MYCOLAB_LIVE_READINGS = Path(os.environ.get(
     "MYCOLAB_LIVE_READINGS", Path.home() / "montra-digital/db.sqlite3"
 ))
 MYCOLAB_PHOTO_INTERVAL_SECONDS = int(os.environ.get("MYCOLAB_PHOTO_INTERVAL_SECONDS", "600"))
+
+MYCOLAB_RESERVA_INICIO = os.environ.get("MYCOLAB_RESERVA_INICIO", "2027-01-22")
+MYCOLAB_AVISOS_EMAIL = os.environ.get("MYCOLAB_AVISOS_EMAIL", "")
+EMAIL_HOST = os.environ.get("MYCOLAB_SMTP_HOST", "localhost")
+EMAIL_PORT = int(os.environ.get("MYCOLAB_SMTP_PORT", "25"))
+EMAIL_USE_TLS = os.environ.get("MYCOLAB_SMTP_TLS", "0") == "1"
+EMAIL_HOST_USER = MYCOLAB_AVISOS_EMAIL
+EMAIL_TIMEOUT = 20
+DEFAULT_FROM_EMAIL = EMAIL_HOST_USER or "webmaster@localhost"
+EMAIL_HOST_PASSWORD = ""
+if pasta_credenciais := os.environ.get("CREDENTIALS_DIRECTORY"):
+    credencial_smtp = Path(pasta_credenciais) / "smtp-password"
+    if credencial_smtp.is_file():
+        EMAIL_HOST_PASSWORD = credencial_smtp.read_text(encoding="utf-8").strip()
+
 DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"

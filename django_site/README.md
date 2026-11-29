@@ -50,6 +50,64 @@ o artigo. A coluna **Estado** mostra se está em rascunho, agendado ou publicado
 em **O que há de novo**. Para publicar já, deixa o agendamento vazio e marca
 **Publicado**. Para voltar a rascunho, limpa a data agendada e desmarca **Publicado**.
 
+## Avisos por e-mail da reserva editorial
+
+O Raspberry Pi verifica a reserva todos os dias às 09h00, hora da Suíça. Conta
+os artigos publicados e agendados de cada uma das quatro semanas. O e-mail
+indica quantos faltam para três em cada semana. Envia novo aviso quando surge
+ou aumenta uma falta e repete ao fim de sete dias se ainda houver faltas.
+
+Confere a contagem em **`myco-site`** com este comando.
+
+```bash
+.venv/bin/python manage.py verificar_reserva_editorial --prever
+```
+
+Para o Gmail, cria uma palavra-passe de aplicação com a verificação em dois
+passos ativa. [Instruções do Google](https://support.google.com/accounts/answer/185833).
+No bloco abaixo, escreve o endereço do Gmail em `MYCOLAB_AVISOS_EMAIL`. Esse
+endereço serve de remetente e destinatário. Introduz a palavra-passe de aplicação
+quando o terminal a pedir. O systemd lê essa credencial de um ficheiro protegido
+no Raspberry Pi.
+
+```bash
+(
+set -euo pipefail
+cd ~/myco-lab-site-django/django_site
+git pull --ff-only
+.venv/bin/python manage.py migrate --noinput
+sudo -v
+sudo install -d -m 700 /etc/mycolab
+sudo tee /etc/mycolab/reserva-editorial.env >/dev/null <<'EOF'
+MYCOLAB_AVISOS_EMAIL=teu-endereco@gmail.com
+MYCOLAB_SMTP_HOST=smtp.gmail.com
+MYCOLAB_SMTP_PORT=587
+MYCOLAB_SMTP_TLS=1
+EOF
+IFS= read -r -s -p 'Palavra-passe de aplicação do Gmail: ' mycolab_app_pass
+printf '\n'
+mycolab_app_pass=${mycolab_app_pass//[[:space:]]/}
+if [ "${#mycolab_app_pass}" -ne 16 ]; then
+    printf '%s\n' 'A palavra-passe de aplicação deve ter 16 caracteres.' >&2
+    exit 1
+fi
+printf '%s\n' "$mycolab_app_pass" | sudo install -m 600 /dev/stdin /etc/mycolab/reserva-smtp-password
+unset mycolab_app_pass
+sudo install -m 644 deploy/mycolab-reserva-editorial.{service,timer} /etc/systemd/system/
+sudo systemctl daemon-reload
+sudo systemctl start mycolab-reserva-editorial.service
+sudo systemctl enable --now mycolab-reserva-editorial.timer
+sudo systemctl list-timers mycolab-reserva-editorial.timer
+)
+```
+
+O arranque manual faz a primeira verificação. Se alguma semana estiver abaixo
+de três artigos, confirma a chegada do aviso ao Gmail. Para ver o resultado do
+envio, usa `sudo journalctl -u mycolab-reserva-editorial.service -n 20`.
+
+A primeira semana começa a 22 de janeiro de 2027. Se o calendário editorial
+mudar, atualiza `MYCOLAB_RESERVA_INICIO` no ficheiro de configuração do serviço.
+
 ## Idiomas
 
 Nos textos informativos, usa-se a terceira pessoa do singular, com formulações

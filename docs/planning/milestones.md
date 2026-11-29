@@ -41,5 +41,5 @@ Guardar cada artigo revisto na administração do Django e usar **Agendar public
 
 ### Aviso de falta de artigos
 
-- [ ] Verificar no Django as quatro semanas da reserva, com um mínimo de três artigos por semana. Contar cada artigo uma vez para os três idiomas. Na semana em curso, somar os artigos já publicados e os agendados para os dias que faltam.
-- [ ] Indicar as datas de cada semana abaixo do mínimo e o número de artigos em falta. Confirmar o canal do aviso antes de o configurar.
+- [x] Preparar a verificação diária das quatro semanas da reserva, com um mínimo de três artigos por semana. Cada artigo conta uma vez para os três idiomas. Na semana em curso, somam-se os artigos já publicados e os agendados.
+- [ ] Ativar no Raspberry Pi o aviso por e-mail e confirmar a entrega. O aviso indica as datas de cada semana abaixo do mínimo e o número de artigos em falta. [Configurar os avisos](../../django_site/README.md#avisos-por-e-mail-da-reserva-editorial).

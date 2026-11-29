@@ -1,0 +1,15 @@
+[Unit]
+Description=Verifica a reserva editorial do My-co-Lab
+Wants=network-online.target
+After=network-online.target
+AssertPathExists=/etc/mycolab/reserva-smtp-password
+
+[Service]
+Type=oneshot
+User=reddevil
+WorkingDirectory=/home/reddevil/myco-lab-site-django/django_site
+EnvironmentFile=/etc/mycolab/reserva-editorial.env
+LoadCredential=smtp-password:/etc/mycolab/reserva-smtp-password
+StateDirectory=mycolab-reserva
+StateDirectoryMode=0700
+ExecStart=/home/reddevil/myco-lab-site-django/django_site/.venv/bin/python manage.py verificar_reserva_editorial

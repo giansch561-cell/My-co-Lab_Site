@@ -1,0 +1,9 @@
+[Unit]
+Description=Verificação diária da reserva editorial do My-co-Lab
+
+[Timer]
+OnCalendar=*-*-* 09:00:00 Europe/Zurich
+Persistent=true
+
+[Install]
+WantedBy=timers.target
