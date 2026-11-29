@@ -1,5 +1,6 @@
 from django.core.validators import FileExtensionValidator
 from django.db import models
+from django.db.models.functions import Now
 from django.urls import reverse
 from django.utils import timezone
 from django.utils.translation import get_language, gettext_lazy as _
@@ -86,7 +87,24 @@ class Ficha(ConteudoTraduzivel):
         super().save(*args, **kwargs)
 
 
+class ArtigoQuerySet(models.QuerySet):
+    def visiveis(self):
+        return self.filter(
+            models.Q(agendado_para__lte=Now())
+            | models.Q(agendado_para__isnull=True, publicado=True)
+        )
+
+
 class Artigo(Ficha):
+    agendado_para = models.DateTimeField(
+        "agendar publicação",
+        blank=True,
+        null=True,
+        help_text=(
+            "Com uma data e hora da Suíça, o artigo só fica visível a partir desse momento. "
+            "Para voltar a rascunho, limpa a data e desmarca «Publicado»."
+        ),
+    )
     texto = models.TextField(blank=True)
     texto_de = models.TextField("texto — alemão", blank=True)
     texto_en = models.TextField("texto — inglês", blank=True)
@@ -99,6 +117,8 @@ class Artigo(Ficha):
         blank=True,
         related_name="artigos",
     )
+
+    objects = ArtigoQuerySet.as_manager()
 
     def get_absolute_url(self):
         return reverse("editorial:artigo", kwargs={"slug": self.slug})

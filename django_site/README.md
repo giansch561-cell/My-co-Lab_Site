@@ -40,6 +40,16 @@ Abre `http://127.0.0.1:8000/` para ver o site e
   data é preenchida na primeira publicação. Para uma ficha já publicada
   antes desta atualização, indica a data original no campo **Data de publicação**.
 
+## Agendar artigos
+
+Em **Administração → Artigos**, guarda o título, o resumo e o texto nos três
+idiomas. Preenche **Agendar publicação** com a data e a hora da Suíça e guarda
+o artigo. A coluna **Estado** mostra se está em rascunho, agendado ou publicado.
+
+À hora marcada, o artigo fica disponível no catálogo, na página individual e
+em **O que há de novo**. Para publicar já, deixa o agendamento vazio e marca
+**Publicado**. Para voltar a rascunho, limpa a data agendada e desmarca **Publicado**.
+
 ## Idiomas
 
 Nos textos informativos, usa-se a terceira pessoa do singular, com formulações

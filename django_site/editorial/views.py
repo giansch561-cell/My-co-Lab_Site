@@ -1,4 +1,6 @@
 from django.conf import settings
+from django.db.models import F
+from django.db.models.functions import Coalesce
 from django.http import FileResponse, Http404, JsonResponse
 from django.shortcuts import render
 from django.views.decorators.cache import cache_control, never_cache
@@ -30,13 +32,17 @@ def inicio(request):
         }
         for secao, rota, imagem_padrao in secoes
     ]
+    publicacoes = [
+        Artigo.objects.visiveis().annotate(data_novidade=Coalesce("agendado_para", "publicado_em")),
+        *(
+            modelo.objects.filter(publicado=True).annotate(data_novidade=F("publicado_em"))
+            for modelo in (Cogumelo, MetodoCultivo, GuiaGrowBox)
+        ),
+    ]
     recentes = []
-    for modelo in (Artigo, Cogumelo, MetodoCultivo, GuiaGrowBox):
-        recentes.extend(
-            modelo.objects.filter(publicado=True, publicado_em__isnull=False)
-            .order_by("-publicado_em", "-pk")[:3]
-        )
-    recentes.sort(key=lambda ficha: ficha.publicado_em, reverse=True)
+    for fichas in publicacoes:
+        recentes.extend(fichas.filter(data_novidade__isnull=False).order_by("-data_novidade", "-pk")[:3])
+    recentes.sort(key=lambda ficha: ficha.data_novidade, reverse=True)
     return render(
         request,
         "editorial/inicio.html",

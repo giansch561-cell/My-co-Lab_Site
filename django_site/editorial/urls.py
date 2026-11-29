@@ -6,7 +6,7 @@ from .models import Artigo, Cogumelo, GuiaGrowBox, MetodoCultivo, Pagina
 
 app_name = "editorial"
 
-artigos = Artigo.objects.filter(publicado=True)
+artigos = Artigo.objects.visiveis()
 cogumelos = Cogumelo.objects.filter(publicado=True).select_related("metodo_cultivo")
 metodos = MetodoCultivo.objects.filter(publicado=True)
 guias_growbox = GuiaGrowBox.objects.filter(publicado=True)

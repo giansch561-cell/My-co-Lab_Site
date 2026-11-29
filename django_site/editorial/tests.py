@@ -3,8 +3,11 @@ import os
 from pathlib import Path
 import sqlite3
 from tempfile import TemporaryDirectory
+from unittest.mock import patch
 
 from django.contrib.auth import get_user_model
+from django.db.models import Value
+from django.db.models.functions import Now
 from django.test import TestCase
 from PIL import Image
 
@@ -301,6 +304,62 @@ class PaginaInicialTest(TestCase):
         artigo.save()
         artigo.refresh_from_db()
         self.assertEqual(artigo.publicado_em, primeira_publicacao)
+
+
+class AgendamentoArtigoTest(TestCase):
+    def test_agenda_no_admin_e_publica_os_tres_idiomas_na_hora_marcada(self):
+        self.client.force_login(get_user_model().objects.create_superuser("editor"))
+        resposta = self.client.post("/admin/editorial/artigo/add/", {
+            "titulo": "Como vive um fungo?",
+            "titulo_de": "Wie lebt ein Pilz?",
+            "titulo_en": "How does a fungus live?",
+            "slug": "como-vive-um-fungo",
+            "ordem": "0",
+            "agendado_para_0": "22/01/2027",
+            "agendado_para_1": "09:00:00",
+            "etapas-TOTAL_FORMS": "0",
+            "etapas-INITIAL_FORMS": "0",
+        })
+        self.assertEqual(resposta.status_code, 302)
+        artigo = Artigo.objects.get(slug="como-vive-um-fungo")
+        hora_marcada = datetime(2027, 1, 22, 8, tzinfo=timezone.utc)
+        self.assertEqual(artigo.agendado_para, hora_marcada)
+        self.assertFalse(artigo.publicado)
+        self.client.logout()
+
+        for momento, visivel in ((hora_marcada - timedelta(seconds=1), False), (hora_marcada, True)):
+            with patch.object(Now, "as_sqlite", side_effect=Value(momento).as_sql):
+                for prefixo, titulo in (
+                    ("", artigo.titulo), ("/de", artigo.titulo_de), ("/en", artigo.titulo_en),
+                ):
+                    with self.subTest(prefixo=prefixo, visivel=visivel):
+                        catalogo = f"{prefixo}/a-volta-dos-cogumelos/"
+                        endereco = f"{catalogo}{artigo.slug}/"
+                        inicio = self.client.get(f"{prefixo}/")
+                        lista = self.client.get(catalogo)
+                        ficha = self.client.get(endereco)
+                        if visivel:
+                            self.assertContains(inicio, f'href="{endereco}"')
+                            self.assertContains(inicio, '<time datetime="2027-01-22T09:00:00+01:00">')
+                            self.assertContains(lista, f'href="{endereco}"')
+                            self.assertContains(ficha, f"<h1>{titulo}</h1>")
+                        else:
+                            self.assertNotContains(inicio, f'href="{endereco}"')
+                            self.assertNotContains(lista, f'href="{endereco}"')
+                            self.assertEqual(ficha.status_code, 404)
+
+    def test_remover_agendamento_volta_a_rascunho_e_preserva_publicacao_manual(self):
+        data = datetime(2000, 1, 1, tzinfo=timezone.utc)
+        artigo = Artigo.objects.create(titulo="Artigo", slug="artigo", agendado_para=data)
+        endereco = "/a-volta-dos-cogumelos/artigo/"
+        self.assertEqual(self.client.get(endereco).status_code, 200)
+        artigo.agendado_para = None
+        artigo.save(update_fields=["agendado_para"])
+        self.assertEqual(self.client.get(endereco).status_code, 404)
+        artigo.publicado = True
+        artigo.publicado_em = datetime(2100, 1, 1, tzinfo=timezone.utc)
+        artigo.save()
+        self.assertEqual(self.client.get(endereco).status_code, 200)
 
 
 class CatalogoAberturaTest(TestCase):

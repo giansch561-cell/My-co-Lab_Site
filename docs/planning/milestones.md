@@ -28,6 +28,8 @@ As sessões de trabalho são normalmente de 30 minutos.
 
 Ter quatro artigos revistos em PT, DE e EN e dois PDFs acabados à data do lançamento. O artigo da primeira frutificação conta para o conteúdo do lançamento. As datas abaixo são a proposta de publicação da reserva.
 
+Guardar cada artigo revisto na administração do Django e usar **Agendar publicação** para definir a data e a hora da Suíça. Os textos de referência ficam no GitHub. [Como agendar artigos](../../django_site/README.md#agendar-artigos).
+
 | Data | Artigo | Guia em PDF |
 |---|---|---|
 | 22 de janeiro | 1 · [Como vive um fungo?](../articles/como-vive-um-fungo.md) (rascunho em PT, DE e EN) | |

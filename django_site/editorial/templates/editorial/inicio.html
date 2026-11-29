@@ -21,7 +21,7 @@
             <ul>
                 {% for ficha in recentes %}
                     <li>
-                        <time datetime="{{ ficha.publicado_em|date:'c' }}">{{ ficha.publicado_em|date:"j M Y" }}</time>
+                        <time datetime="{{ ficha.data_novidade|date:'c' }}">{{ ficha.data_novidade|date:"j M Y" }}</time>
                         <a href="{{ ficha.get_absolute_url }}">{{ ficha|texto_localizado:"titulo" }}</a>
                     </li>
                 {% endfor %}
