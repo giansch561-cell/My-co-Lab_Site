@@ -38,3 +38,8 @@ Guardar cada artigo revisto na administração do Django e usar **Agendar public
 | 29 de janeiro a 4 de fevereiro | 3 a 5 | 29 de janeiro |
 | 5 a 11 de fevereiro | 3 a 5 | |
 | 12 a 18 de fevereiro | 3 a 5 | 12 de fevereiro |
+
+### Aviso de falta de artigos
+
+- [ ] Verificar no Django as quatro semanas da reserva, com um mínimo de três artigos por semana. Contar cada artigo uma vez para os três idiomas. Na semana em curso, somar os artigos já publicados e os agendados para os dias que faltam.
+- [ ] Indicar as datas de cada semana abaixo do mínimo e o número de artigos em falta. Confirmar o canal do aviso antes de o configurar.
