@@ -34,7 +34,7 @@ Guardar cada artigo revisto na administração do Django e usar **Agendar public
 
 | Semana da reserva | Artigos | Guia em PDF |
 |---|---|---|
-| 22 a 28 de janeiro de 2027 | 3 a 5. Primeiro rascunho em PT, DE e EN em 22 de janeiro, [Como vive um fungo?](../articles/como-vive-um-fungo.md) | |
+| 22 a 28 de janeiro de 2027 | 3 a 5. [Como vive um fungo?](../articles/como-vive-um-fungo.md) previsto para dia 22, com rascunho em PT, DE e EN | |
 | 29 de janeiro a 4 de fevereiro | 3 a 5 | 29 de janeiro |
 | 5 a 11 de fevereiro | 3 a 5 | |
 | 12 a 18 de fevereiro | 3 a 5 | 12 de fevereiro |
