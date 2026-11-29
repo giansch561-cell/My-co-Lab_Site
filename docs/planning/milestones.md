@@ -16,6 +16,8 @@
 
 O percurso da [primeira frutificação](../articles/primeira-frutificacao-cogumelo-ostra.md) à ficha [Cogumelo-ostra](../articles/cogumelo-ostra.md) e ao método [Cultivo num saco pronto](../articles/cultivo-num-saco-pronto.md) está ligado na prévia.
 
+A apresentação das imagens das duas fichas foi confirmada no telemóvel.
+
 As primeiras fontes das fichas já estão na Bibliografia da prévia. [Royal Botanic Gardens, Kew · Oyster](https://growwild.kew.org/plants/oyster) · [Fine Funghi · Pilzbox](https://biopilz.ch/produkte/pilzbox/).
 
 A migração `0009_livros_da_bibliografia` acrescenta os sete livros do catálogo editorial. O autor e a edição do «Pilzführer» ficam por confirmar no exemplar.
@@ -28,7 +30,7 @@ Ter quatro artigos revistos em PT, DE e EN e dois PDFs acabados à data do lanç
 
 | Data | Artigo | Guia em PDF |
 |---|---|---|
-| 22 de janeiro | 1 | |
+| 22 de janeiro | 1 · [Como vive um fungo?](../articles/como-vive-um-fungo.md) (rascunho em PT, DE e EN) | |
 | 29 de janeiro | 2 | 1 |
 | 5 de fevereiro | 3 | |
 | 12 de fevereiro | 4 | 2 |
