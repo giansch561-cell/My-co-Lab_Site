@@ -2,7 +2,7 @@
 
 Identificador no endereço `o-que-e-o-substrato`.
 
-Rascunho para **À volta dos cogumelos**. Quarto artigo da reserva editorial, proposto para 29 de janeiro de 2027 às 09h00, hora da Suíça.
+Cópia editorial do quarto artigo da reserva, na secção **À volta dos cogumelos**. Agendamento confirmado para 29 de janeiro de 2027 às 09h00, hora da Suíça.
 
 ## Português
 

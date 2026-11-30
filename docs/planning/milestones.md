@@ -18,7 +18,7 @@
 
 | Período | Prioridade | Resultado a confirmar |
 |---|---|---|
-| 30 de novembro a 6 de dezembro de 2026 | Primeira semana da reserva editorial | Agendar «O que são os primórdios?» para 25 de janeiro às 09h00, fechar a primeira semana de publicação com três artigos e chegar a quatro artigos agendados no total. |
+| 30 de novembro a 6 de dezembro de 2026 | Primeira semana da reserva editorial | Concluído. A primeira semana de publicação tem três artigos e a reserva tem quatro artigos agendados no total. |
 | 7 a 13 de dezembro | Continuar a reserva editorial | Oito artigos revistos e agendados, cada um em PT, DE e EN. |
 | 14 a 20 de dezembro | Fechar a reserva editorial | Doze artigos agendados, com pelo menos três em cada uma das quatro semanas da reserva. |
 | 21 a 27 de dezembro | Primeiro PDF pago | Rever «Cultivar cogumelos-ostra num saco pronto», da abertura à primeira colheita, com imagens próprias e uma folha de acompanhamento. Confirmar que a versão final abre no telemóvel. |
@@ -58,7 +58,7 @@ Para cada artigo, entregar o comando completo pronto a colar no terminal do VS C
 | Semana da reserva | Artigos | Guia em PDF |
 |---|---|---|
 | 22 a 28 de janeiro de 2027 | 3 a 5. [Como vive um fungo?](../articles/como-vive-um-fungo.md) agendado para dia 22 às 09h00. [O que são os primórdios?](../articles/o-que-sao-os-primordios.md) agendado para dia 25 às 09h00. [Como se espalham os esporos?](../articles/como-se-espalham-os-esporos.md) agendado para dia 27 às 09h00. Horas da Suíça. | |
-| 29 de janeiro a 4 de fevereiro | 3 a 5. [O que é o substrato no cultivo de cogumelos?](../articles/o-que-e-o-substrato.md) em rascunho nos três idiomas para dia 29 às 09h00, hora da Suíça. | 29 de janeiro |
+| 29 de janeiro a 4 de fevereiro | 3 a 5. [O que é o substrato no cultivo de cogumelos?](../articles/o-que-e-o-substrato.md) agendado para dia 29 às 09h00. [Da colonização à frutificação](../articles/da-colonizacao-a-frutificacao.md) em rascunho nos três idiomas para 1 de fevereiro às 09h00. Horas da Suíça. | 29 de janeiro |
 | 5 a 11 de fevereiro | 3 a 5 | |
 | 12 a 18 de fevereiro | 3 a 5 | 12 de fevereiro |
 
