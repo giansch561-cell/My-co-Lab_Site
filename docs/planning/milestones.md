@@ -19,17 +19,17 @@
 | Período | Prioridade | Resultado a confirmar |
 |---|---|---|
 | 30 de novembro a 6 de dezembro de 2026 | Primeira semana da reserva editorial | Concluído. A primeira semana de publicação tem três artigos e a reserva tem quatro artigos agendados no total. |
-| 7 a 13 de dezembro | Continuar a reserva editorial | Oito artigos revistos e agendados, cada um em PT, DE e EN. |
-| 14 a 20 de dezembro | Fechar a reserva editorial | Doze artigos agendados, com pelo menos três em cada uma das quatro semanas da reserva. |
-| 21 a 27 de dezembro | Primeiro PDF pago | Rever «Cultivar cogumelos-ostra num saco pronto», da abertura à primeira colheita, com imagens próprias e uma folha de acompanhamento. Confirmar que a versão final abre no telemóvel. |
+| Até 6 de dezembro | Preparar o primeiro PDF | Escolher a estrutura do guia, reunir fotografias e notas do Projeto 1 e guardar os registos da segunda frutificação. |
+| 7 a 20 de dezembro | Escrever e rever o guia de cultivo em saco | Terminar o texto base, escolher fotografias e preparar a folha de acompanhamento. Redigir as versões PT, DE e EN a partir do texto revisto. |
+| 21 a 27 de dezembro | Preparar a primeira ficha paga | Proposta de tema «Cogumelo-ostra». Criar um modelo reutilizável e avaliar 1–2 CHF como preço inicial. Preparar a nota da segunda frutificação quando houver resultados. |
 | 28 de dezembro a 3 de janeiro de 2027 | Preparar a publicação | Ter domínio, alojamento e HTTPS preparados. Fazer uma cópia da base de dados e dos ficheiros carregados e confirmar que se podem recuperar. |
-| 4 a 10 de janeiro | Segundo PDF pago | Escolher o tema a partir do material mais adiantado e rever a versão para a data prevista na reserva. |
+| 4 a 10 de janeiro | Fechar os dois PDFs e decidir a disponibilização | Rever ficheiros, fontes, imagens e leitura no telemóvel. Decidir se ficam disponíveis para compra a 15 de janeiro e, nesse caso, testar pagamento e entrega antes do lançamento. |
 | 11 a 14 de janeiro | Testar a versão de lançamento | Com alguns conhecidos, abrir o site fora da rede de casa e no telemóvel. Testar PT, DE e EN, ligações, imagens, vídeos e a publicação agendada. Corrigir os problemas que impedem a publicação. |
 | 15 de janeiro | Publicar | Abrir o endereço público num telemóvel fora da rede de casa e confirmar que a página inicial e os conteúdos de lançamento estão acessíveis. |
 
-As metas de quatro, oito e doze artigos são pontos de revisão. Se a prévia por HTTPS ainda não estiver pronta a 3 de janeiro, dar prioridade à publicação na semana seguinte e decidir em conjunto a nova data do segundo PDF.
+A reserva editorial fica em pausa e o primeiro guia pode avançar já. A meta de 12 artigos mantém-se para quando se retomar a reserva. Se a prévia por HTTPS ainda não estiver pronta a 3 de janeiro, dar prioridade à publicação e rever em conjunto o que cabe na última semana.
 
-Registar novas ideias na [lista de retoma](ideas.md). Os avisos por e-mail têm um ponto de retoma no fim deste plano. A loja completa, a área privada, o vídeo promocional e alterações à GrowBox podem ser tratados em sessões próprias depois do lançamento.
+Registar novas ideias na [lista de retoma](ideas.md). A loja completa, a área privada e o vídeo promocional ficam para depois do lançamento. A afinação da GrowBox pode avançar em sessões próprias, antes de se iniciar o Projeto 2.
 
 ## Trabalhos até à publicação
 
@@ -47,7 +47,8 @@ A decisão sobre domínio e alojamento pode ser preparada enquanto a produção 
 - [ ] Confirmar o percurso do artigo da primeira frutificação para a ficha Cogumelo-ostra e o método Cultivo num saco pronto. Rever a introdução ao projeto na página inicial e a secção «O que há de novo».
 - [ ] Decidir se basta mostrar o e-mail de contacto ou se se inclui uma página de contacto. Rever a informação de privacidade aplicável à versão que será publicada.
 - [ ] Retomar a reserva quando combinado. Confirmar «O que é uma micorriza?» no Django e preencher os horários em falta até perfazer três artigos por semana durante quatro semanas.
-- [ ] Acabar o PDF «Cultivar cogumelos-ostra num saco pronto». Preparar o segundo PDF a partir do conteúdo mais adiantado. Rever fontes, imagens e legibilidade no telemóvel.
+- [ ] Acabar o guia e a primeira ficha paga até ao lançamento. Rever fontes, imagens e legibilidade no telemóvel.
+- [ ] Documentar a segunda frutificação do Projeto 1 com datas, fotografias e notas. Preparar um artigo curto em PT, DE e EN, ligado ao registo da primeira frutificação. Acrescentar ao guia uma nota sobre o que foi observado, quando o ciclo estiver documentado.
 
 ### 3. Preparar a versão pública
 
@@ -63,7 +64,21 @@ A decisão sobre domínio e alojamento pode ser preparada enquanto a produção 
 - [ ] Corrigir os problemas que impedem a publicação e guardar uma cópia final.
 - [ ] A 15 de janeiro, publicar pelo domínio oficial, repetir as verificações principais, submeter o sitemap e partilhar o link com os primeiros conhecidos. Recolher as primeiras opiniões.
 
-A loja, o PayPal, a área pessoal, a análise de visitas, o vídeo promocional e as melhorias da GrowBox ficam na lista de retoma. Os avisos por e-mail da reserva continuam em pausa.
+A loja completa, a área pessoal, a análise de visitas e o vídeo promocional ficam na lista de retoma. Se houver venda no lançamento, fica por escolher o canal de pagamento e entrega. Os avisos por e-mail da reserva continuam em pausa.
+
+## PDFs pagos para o lançamento
+
+1. **Guia de cultivo de cogumelos-ostra num saco pronto.** Preparar um guia com a sequência da abertura à primeira colheita, fotografias próprias, uma folha de acompanhamento e uma nota sobre a segunda frutificação com os resultados do Projeto 1. [Notas para o guia](ideas.md#guia-de-cultivo-de-cogumelo-ostra-num-saco-pronto).
+2. **Ficha detalhada de cogumelo-ostra.** Proposta para o primeiro PDF curto, com características, habitat, imagens e fontes. Manter a ficha breve gratuita no site e usar o modelo da ficha paga nas próximas espécies. Avaliar 1–2 CHF por ficha como preço inicial. O preço do guia e o meio de venda ficam por decidir.
+
+## GrowBox e próximo cultivo
+
+- [ ] Guardar as fotografias e os registos de temperatura, humidade e funcionamento do ventilador e do humidificador da segunda frutificação. Anotar o aspeto dos cogumelos à medida que crescem.
+- [ ] Verificar a renovação de ar da caixa e observar a evolução da humidade após os ciclos do ventilador. Se houver medidor, acompanhar o CO₂ no interior. Pés compridos e chapéus pequenos no cogumelo-ostra justificam investigar a renovação de ar. [Cornell Small Farms · Seven Stages of Cultivation](https://smallfarms.cornell.edu/resources/methods-of-commercial-mushroom-cultivation-in-the-northeastern-united-states/2-seven-stages-of-cultivation/).
+- [ ] Testar um ajuste de ventilação ou de humidificação de cada vez e registar o efeito. Agendar alterações maiores entre cultivos.
+- [ ] Escolher uma espécie para o Projeto 2 depois de afinar a caixa. Considerar primeiro um Pleurotus rosa (Rosenseitling) ou amarelo (Zitronenseitling), com requisitos adequados à caixa. O champignon continua como opção para um projeto com outro método de cultivo. [Penn State Extension · Mushrooms Substrate Management](https://extension.psu.edu/forage-and-food-crops/mushrooms/substrate-management).
+
+O Projeto 2 pode começar antes de 15 de janeiro se a caixa estiver pronta e houver tempo. A publicação do site tem o seu próprio calendário.
 
 ## Conteúdo em preparação
 
@@ -83,9 +98,7 @@ As sessões de trabalho são normalmente de 30 minutos.
 
 Publicar **3 a 5 artigos por semana**. Cada artigo conta como uma publicação e é preparado em PT, DE e EN.
 
-Para lançar com quatro semanas de avanço, ter pelo menos **12 artigos revistos e agendados**. Uma cadência de cinco por semana requer **20 artigos** para as quatro semanas. Ter também dois PDFs acabados à data do lançamento. O artigo da primeira frutificação faz parte dos conteúdos de lançamento.
-
-Depois de agendar os 12 artigos da reserva mínima, começar o primeiro guia em PDF pago, **Cultivar cogumelos-ostra num saco pronto**. [Notas para o guia](ideas.md#guia-de-cultivo-de-cogumelo-ostra-num-saco-pronto).
+A meta para quatro semanas de avanço é ter pelo menos **12 artigos revistos e agendados**. Uma cadência de cinco por semana requer **20 artigos** para as quatro semanas. O artigo da primeira frutificação faz parte dos conteúdos de lançamento.
 
 Guardar cada artigo revisto na administração do Django e usar **Agendar publicação** para definir a data e a hora da Suíça. Os textos de referência ficam no GitHub. [Como agendar artigos](../../django_site/README.md#agendar-artigos).
 
