@@ -53,6 +53,8 @@ Depois de agendar os 12 artigos da reserva mínima, começar o primeiro guia em 
 
 Guardar cada artigo revisto na administração do Django e usar **Agendar publicação** para definir a data e a hora da Suíça. Os textos de referência ficam no GitHub. [Como agendar artigos](../../django_site/README.md#agendar-artigos).
 
+Para cada artigo, entregar o comando completo pronto a colar no terminal do VS Code ligado ao `myco-site`. O bloco obtém o texto do GitHub e confirma o horário depois de guardar no Django.
+
 | Semana da reserva | Artigos | Guia em PDF |
 |---|---|---|
 | 22 a 28 de janeiro de 2027 | 3 a 5. [Como vive um fungo?](../articles/como-vive-um-fungo.md) agendado para dia 22 às 09h00. [O que são os primórdios?](../articles/o-que-sao-os-primordios.md) agendado para dia 25 às 09h00. [Como se espalham os esporos?](../articles/como-se-espalham-os-esporos.md) em rascunho nos três idiomas para dia 27 às 09h00. Horas da Suíça. | |
