@@ -2,7 +2,7 @@
 
 Identificador no endereço `como-se-espalham-os-esporos`.
 
-Rascunho para **À volta dos cogumelos**. Terceiro artigo da reserva editorial, proposto para 27 de janeiro de 2027 às 09h00, hora da Suíça.
+Cópia editorial para **À volta dos cogumelos**. Terceiro artigo da reserva editorial, com agendamento confirmado para 27 de janeiro de 2027 às 09h00, hora da Suíça.
 
 ## Português
 
