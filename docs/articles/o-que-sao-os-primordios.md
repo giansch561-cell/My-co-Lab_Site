@@ -2,7 +2,7 @@
 
 Identificador no endereço `o-que-sao-os-primordios`.
 
-Rascunho para **À volta dos cogumelos**. Segundo artigo da reserva editorial, proposto para 25 de janeiro de 2027 às 09h00, hora da Suíça.
+Cópia editorial do segundo artigo da reserva, na secção **À volta dos cogumelos**. Agendamento confirmado para 25 de janeiro de 2027 às 09h00, hora da Suíça.
 
 ## Português
 
