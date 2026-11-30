@@ -2,7 +2,7 @@
 
 Identificador no endereço `da-colonizacao-a-frutificacao`.
 
-Rascunho para **À volta dos cogumelos**. Quinto artigo da reserva editorial, proposto para 1 de fevereiro de 2027 às 09h00, hora da Suíça.
+Cópia editorial do quinto artigo da reserva, na secção **À volta dos cogumelos**. Agendamento confirmado para 1 de fevereiro de 2027 às 09h00, hora da Suíça.
 
 ## Português
 

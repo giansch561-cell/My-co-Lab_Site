@@ -58,7 +58,7 @@ Para cada artigo, entregar o comando completo pronto a colar no terminal do VS C
 | Semana da reserva | Artigos | Guia em PDF |
 |---|---|---|
 | 22 a 28 de janeiro de 2027 | 3 a 5. [Como vive um fungo?](../articles/como-vive-um-fungo.md) agendado para dia 22 às 09h00. [O que são os primórdios?](../articles/o-que-sao-os-primordios.md) agendado para dia 25 às 09h00. [Como se espalham os esporos?](../articles/como-se-espalham-os-esporos.md) agendado para dia 27 às 09h00. Horas da Suíça. | |
-| 29 de janeiro a 4 de fevereiro | 3 a 5. [O que é o substrato no cultivo de cogumelos?](../articles/o-que-e-o-substrato.md) agendado para dia 29 às 09h00. [Da colonização à frutificação](../articles/da-colonizacao-a-frutificacao.md) em rascunho nos três idiomas para 1 de fevereiro às 09h00. Horas da Suíça. | 29 de janeiro |
+| 29 de janeiro a 4 de fevereiro | 3 a 5. [O que é o substrato no cultivo de cogumelos?](../articles/o-que-e-o-substrato.md) agendado para dia 29 às 09h00. [Da colonização à frutificação](../articles/da-colonizacao-a-frutificacao.md) agendado para 1 de fevereiro às 09h00. [O que se vê debaixo do chapéu?](../articles/debaixo-do-chapeu.md) em rascunho nos três idiomas para 3 de fevereiro às 09h00. Horas da Suíça. | 29 de janeiro |
 | 5 a 11 de fevereiro | 3 a 5 | |
 | 12 a 18 de fevereiro | 3 a 5 | 12 de fevereiro |
 
