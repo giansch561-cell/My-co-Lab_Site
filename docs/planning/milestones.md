@@ -2,7 +2,7 @@
 
 **Data prevista** — 15 de janeiro de 2027
 
-**Estado a 29 de novembro de 2026** — 3 de 7 marcos concluídos
+**Estado a 30 de novembro de 2026** — 3 de 7 marcos concluídos
 
 - [x] Definir a estrutura, a navegação e a identidade visual.
 - [x] Ter a prévia em Django a funcionar no Raspberry Pi em PT, DE e EN.
@@ -31,6 +31,40 @@ As metas de quatro, oito e doze artigos são pontos de revisão. Se a prévia po
 
 Registar novas ideias na [lista de retoma](ideas.md). Os avisos por e-mail têm um ponto de retoma no fim deste plano. A loja completa, a área privada, o vídeo promocional e alterações à GrowBox podem ser tratados em sessões próprias depois do lançamento.
 
+## Trabalhos até à publicação
+
+### 1. Decidir domínio e alojamento
+
+- [ ] Confirmar o nome público e escolher o domínio principal.
+- [ ] Escolher entre publicar no Raspberry Pi e usar alojamento externo. Confirmar o que fica no Raspberry Pi, incluindo a origem das imagens e medições da MycoBox Live.
+- [ ] Registar o domínio escolhido e anotar onde se gerem o domínio, o DNS e o alojamento.
+
+A decisão sobre domínio e alojamento pode ser preparada enquanto a produção de novos artigos está em pausa.
+
+### 2. Fechar os conteúdos de lançamento e retomar a reserva
+
+- [ ] Rever em PT, DE e EN as páginas Início, Como tudo começou, À volta dos cogumelos, Cogumelos, Cultivo, MycoBox e Bibliografia. Confirmar títulos, resumos, imagens e ligações.
+- [ ] Confirmar o percurso do artigo da primeira frutificação para a ficha Cogumelo-ostra e o método Cultivo num saco pronto. Rever a introdução ao projeto na página inicial e a secção «O que há de novo».
+- [ ] Decidir se basta mostrar o e-mail de contacto ou se se inclui uma página de contacto. Rever a informação de privacidade aplicável à versão que será publicada.
+- [ ] Retomar a reserva quando combinado. Confirmar «O que é uma micorriza?» no Django e preencher os horários em falta até perfazer três artigos por semana durante quatro semanas.
+- [ ] Acabar o PDF «Cultivar cogumelos-ostra num saco pronto». Preparar o segundo PDF a partir do conteúdo mais adiantado. Rever fontes, imagens e legibilidade no telemóvel.
+
+### 3. Preparar a versão pública
+
+- [ ] Configurar o domínio, o DNS, o HTTPS e o serviço Django de produção. Confirmar o arranque após reinício.
+- [ ] Rever as definições de produção do Django, as credenciais, o acesso à administração, o serviço de ficheiros estáticos e os ficheiros carregados. Executar `manage.py check --deploy` com as definições de produção. [Lista de publicação do Django](https://docs.djangoproject.com/en/5.2/howto/deployment/checklist/).
+- [ ] Copiar a base de dados e os ficheiros carregados, incluindo imagens e vídeos. Testar o restauro numa cópia separada.
+- [ ] Preparar título e descrição da página inicial para pesquisa e partilha. Confirmar que o endereço público e o sitemap estão prontos.
+
+### 4. Testar e publicar
+
+- [ ] Entre 11 e 14 de janeiro, pedir a alguns conhecidos para abrir a prévia fora da rede de casa. Testar também no próprio telemóvel com dados móveis.
+- [ ] Em PT, DE e EN, rever navegação, mudança de idioma, fichas, páginas, imagens, timelapses e MycoBox Live. Confirmar que um artigo agendado só aparece na data prevista e que entra em «O que há de novo».
+- [ ] Corrigir os problemas que impedem a publicação e guardar uma cópia final.
+- [ ] A 15 de janeiro, publicar pelo domínio oficial, repetir as verificações principais, submeter o sitemap e partilhar o link com os primeiros conhecidos. Recolher as primeiras opiniões.
+
+A loja, o PayPal, a área pessoal, a análise de visitas, o vídeo promocional e as melhorias da GrowBox ficam na lista de retoma. Os avisos por e-mail da reserva continuam em pausa.
+
 ## Conteúdo em preparação
 
 O percurso da [primeira frutificação](../articles/primeira-frutificacao-cogumelo-ostra.md) à ficha [Cogumelo-ostra](../articles/cogumelo-ostra.md) e ao método [Cultivo num saco pronto](../articles/cultivo-num-saco-pronto.md) está ligado na prévia.
@@ -44,6 +78,8 @@ A migração `0009_livros_da_bibliografia` acrescenta os sete livros do catálog
 As sessões de trabalho são normalmente de 30 minutos.
 
 ## Reserva editorial
+
+**Em pausa a 30 de novembro de 2026.** Seis artigos têm agendamento confirmado e cobrem as duas primeiras semanas. «O que é uma micorriza?» está pronto em PT, DE e EN, com o agendamento de 5 de fevereiro por confirmar no Django. Ao retomar, rever o estado no admin e preparar os cinco artigos ainda por escrever.
 
 Publicar **3 a 5 artigos por semana**. Cada artigo conta como uma publicação e é preparado em PT, DE e EN.
 
