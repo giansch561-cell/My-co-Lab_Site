@@ -113,6 +113,27 @@ Para usar STARTTLS, configura `MYCOLAB_SMTP_PORT=587`, `MYCOLAB_SMTP_TLS=1` e
 A primeira semana começa a 22 de janeiro de 2027. Se o calendário editorial
 mudar, atualiza `MYCOLAB_RESERVA_INICIO` no ficheiro de configuração do serviço.
 
+## Loja de demonstração no Raspberry Pi
+
+No terminal ligado a `reddevil@myco-site`, abre `django_site` e executa:
+
+```bash
+bash deploy/preparar-loja-sandbox.sh
+```
+
+O comando instala as migrações, cria um produto de **2 CHF de teste** e pede o
+Client ID e o Secret da aplicação PayPal **Sandbox**. Guarda as credenciais fora
+do Git, configura o serviço `mycolab-preview.service` e liga a loja nesse serviço.
+
+1. Abre **Loja** e cria uma conta de cliente Django. Escolhe o produto de teste.
+2. No PayPal, entra com a conta fictícia **Personal** do Sandbox e aprova o pedido.
+3. De regresso ao site, confirma o pagamento de teste. Em **A minha biblioteca**,
+   verifica a data e descarrega o PDF de demonstração.
+4. Termina sessão e volta a entrar para descarregar o PDF novamente.
+
+O ficheiro de teste fica na pasta privada `django_site/pdfs-loja/`. As credenciais
+deste percurso destinam-se ao Sandbox.
+
 ## Idiomas
 
 Nos textos informativos, usa-se a terceira pessoa do singular, com formulações

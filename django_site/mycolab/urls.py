@@ -11,6 +11,7 @@ urlpatterns = [
     path("admin/", admin.site.urls),
 ]
 urlpatterns += i18n_patterns(
+    path("", include("loja.urls")),
     path("", include("editorial.urls")),
     prefix_default_language=False,
 )

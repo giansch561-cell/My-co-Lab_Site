@@ -1,0 +1,26 @@
+{% extends "loja/base.html" %}
+{% load i18n %}
+{% block titulo %}{% translate "A minha biblioteca" %} | My-co-Lab{% endblock %}
+{% block loja %}
+    <h1>{% translate "A minha biblioteca" %}</h1>
+    <ul class="loja-biblioteca">
+        {% for compra in compras %}
+            <li>
+                <div>
+                    <h2>{{ compra.produto.titulo_localizado }}</h2>
+                    <time datetime="{{ compra.pago_em|date:'c' }}">{{ compra.pago_em|date:"DATE_FORMAT" }}</time>
+                </div>
+                <a class="botao" href="{% url 'loja:descarregar' compra.pk %}">{% translate "Descarregar PDF" %}</a>
+            </li>
+        {% empty %}
+            <li>{% translate "Ainda não há compras nesta biblioteca." %}</li>
+        {% endfor %}
+    </ul>
+    <div class="loja-acoes">
+        <a href="{% url 'loja:catalogo' %}">{% translate "Ir para a loja" %}</a>
+        <form method="post" action="{% url 'loja:sair' %}">
+            {% csrf_token %}
+            <button class="botao" type="submit">{% translate "Terminar sessão" %}</button>
+        </form>
+    </div>
+{% endblock %}

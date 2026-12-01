@@ -1,0 +1,28 @@
+{% extends "loja/base.html" %}
+{% load static i18n %}
+{% block titulo %}{% translate "Loja" %} | My-co-Lab{% endblock %}
+{% block loja %}
+    <h1>{% translate "Loja" %}</h1>
+    {% if request.GET.cancelado %}<p role="status">{% translate "Compra cancelada no PayPal." %}</p>{% endif %}
+    {% for produto in produtos %}
+        <article class="loja-produto">
+            <img src="{% static 'editorial/abertura-cultivo.webp' %}" alt="">
+            <div>
+                <h2>{{ produto.titulo_localizado }}</h2>
+                <p>{{ produto.resumo_localizado }}</p>
+                <p><strong>{{ produto.preco }} CHF</strong> · PDF</p>
+                {% if user.is_authenticated %}
+                    <form method="post" action="{% url 'loja:comprar' produto.slug %}">
+                        {% csrf_token %}
+                        <button class="botao" type="submit">{% translate "Comprar em teste" %}</button>
+                    </form>
+                {% else %}
+                    {% url 'loja:catalogo' as loja %}
+                    <a class="botao" href="{% url 'loja:entrar' %}?next={{ loja|urlencode }}">{% translate "Entrar para comprar" %}</a>
+                {% endif %}
+            </div>
+        </article>
+    {% empty %}
+        <p>{% translate "Ainda não há produtos disponíveis." %}</p>
+    {% endfor %}
+{% endblock %}

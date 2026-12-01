@@ -26,6 +26,7 @@ INSTALLED_APPS = [
     "django.contrib.messages",
     "django.contrib.staticfiles",
     "editorial.apps.EditorialConfig",
+    "loja",
 ]
 
 MIDDLEWARE = [
@@ -50,6 +51,7 @@ TEMPLATES = [{
             "django.template.context_processors.request",
             "django.contrib.auth.context_processors.auth",
             "django.contrib.messages.context_processors.messages",
+            "loja.context_processors.loja_sandbox",
         ],
     },
 }]
@@ -83,6 +85,10 @@ STATIC_URL = "/static/"
 STATIC_ROOT = BASE_DIR / "staticfiles"
 MEDIA_URL = "/media/"
 MEDIA_ROOT = Path(os.environ.get("DJANGO_MEDIA_ROOT", BASE_DIR / "media"))
+MYCOLAB_LOJA_SANDBOX = os.environ.get("MYCOLAB_LOJA_SANDBOX", "0") == "1"
+MYCOLAB_LOJA_PDFS = BASE_DIR / "pdfs-loja"
+MYCOLAB_PAYPAL_CLIENT_ID = os.environ.get("MYCOLAB_PAYPAL_CLIENT_ID", "")
+MYCOLAB_PAYPAL_SECRET = ""
 MYCOLAB_LIVE_PHOTO = Path(os.environ.get(
     "MYCOLAB_LIVE_PHOTO", Path.home() / ".local/share/mycolab-growbox/latest.jpg"
 ))
@@ -105,5 +111,8 @@ if pasta_credenciais := os.environ.get("CREDENTIALS_DIRECTORY"):
     credencial_smtp = Path(pasta_credenciais) / "smtp-password"
     if credencial_smtp.is_file():
         EMAIL_HOST_PASSWORD = credencial_smtp.read_text(encoding="utf-8").strip()
+    credencial_paypal = Path(pasta_credenciais) / "paypal-sandbox-secret"
+    if MYCOLAB_LOJA_SANDBOX and credencial_paypal.is_file():
+        MYCOLAB_PAYPAL_SECRET = credencial_paypal.read_text(encoding="utf-8").strip()
 
 DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"

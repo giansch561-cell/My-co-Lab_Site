@@ -1,0 +1,11 @@
+{% extends "loja/base.html" %}
+{% load i18n %}
+{% block titulo %}{% translate "Criar conta" %} | My-co-Lab{% endblock %}
+{% block loja %}
+    <h1>{% translate "Criar conta" %}</h1>
+    <form class="loja-formulario" method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button class="botao" type="submit">{% translate "Criar conta" %}</button>
+    </form>
+{% endblock %}

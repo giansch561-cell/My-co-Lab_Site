@@ -7,6 +7,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>{% block titulo %}My-co-Lab{% endblock %}</title>
     <link rel="stylesheet" href="{% static 'editorial/site.css' %}">
+    {% block estilos %}{% endblock %}
 </head>
 <body>
     <a class="saltar" href="#conteudo">{% translate "Ir para o conteúdo" %}</a>

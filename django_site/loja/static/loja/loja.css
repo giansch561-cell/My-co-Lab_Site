@@ -1,0 +1,92 @@
+.loja-aviso {
+    margin: 0 0 1.5rem;
+    color: var(--musgo-escuro);
+}
+
+.loja-produto {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+    align-items: center;
+    gap: clamp(1rem, 3vw, 3rem);
+    max-width: 65rem;
+    padding: clamp(1rem, 2vw, 2rem);
+    border: 1px solid var(--borda);
+    border-radius: .4rem;
+}
+
+.loja-produto + .loja-produto {
+    margin-top: 1rem;
+}
+
+.loja-produto img {
+    border-radius: .3rem;
+}
+
+.loja-formulario {
+    max-width: 34rem;
+}
+
+.loja-formulario label {
+    display: block;
+    margin-bottom: .25rem;
+}
+
+.loja-formulario input:not([type="hidden"]) {
+    width: 100%;
+    padding: .55rem .65rem;
+    border: 1px solid var(--musgo);
+    border-radius: .25rem;
+    font: inherit;
+}
+
+.loja-formulario input:focus-visible, button.botao:focus-visible {
+    outline: 2px solid var(--musgo);
+    outline-offset: 3px;
+}
+
+.loja-formulario .helptext {
+    display: block;
+    margin-top: .35rem;
+}
+
+.loja-biblioteca {
+    max-width: 60rem;
+    margin: 0 0 1.25rem;
+    padding: 0;
+    list-style: none;
+}
+
+.loja-biblioteca li {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--borda);
+}
+
+.loja-biblioteca h2 {
+    margin-bottom: .25rem;
+    font-size: clamp(1.35rem, 2vw, 2rem);
+}
+
+.loja-acoes {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem 1.5rem;
+}
+
+button.botao {
+    border: 0;
+    cursor: pointer;
+    font: inherit;
+    font-weight: 650;
+}
+
+@media (max-width: 41rem) {
+    .loja-produto {
+        grid-template-columns: 1fr;
+    }
+}

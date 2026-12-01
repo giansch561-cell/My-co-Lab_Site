@@ -1,0 +1,133 @@
+from io import StringIO
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from unittest.mock import patch
+
+from django.contrib.auth import get_user_model
+from django.core.management import call_command
+from django.test import TestCase, override_settings
+from django.urls import reverse
+
+from .models import Compra, Produto
+
+
+@override_settings(MYCOLAB_LOJA_SANDBOX=True, MYCOLAB_PAYPAL_CLIENT_ID="teste", MYCOLAB_PAYPAL_SECRET="teste")
+class PagamentoSandboxTests(TestCase):
+    @classmethod
+    def setUpTestData(cls):
+        user_model = get_user_model()
+        cls.cliente = user_model.objects.create_user("comprador")
+        cls.outro = user_model.objects.create_user("outra-conta")
+
+    def setUp(self):
+        pasta = self.enterContext(TemporaryDirectory())
+        self.enterContext(self.settings(MYCOLAB_LOJA_PDFS=Path(pasta)))
+        call_command("preparar_loja_sandbox", stdout=StringIO())
+        self.produto = Produto.objects.get()
+        self.client.force_login(self.cliente)
+
+    def comprar(self, enviar):
+        enviar.side_effect = [
+            {"access_token": "token-teste"},
+            {
+                "id": "PEDIDO-1",
+                "links": [{"rel": "payer-action", "href": "https://www.sandbox.paypal.com/checkoutnow?token=PEDIDO-1"}],
+            },
+        ]
+        url = reverse("loja:comprar", args=[self.produto.slug])
+        redirecao = self.client.post(url)
+        self.assertEqual(redirecao.status_code, 302)
+        self.assertEqual(redirecao.url, "https://www.sandbox.paypal.com/checkoutnow?token=PEDIDO-1")
+        compra = Compra.objects.get()
+        self.assertEqual(self.client.post(url).url, redirecao.url)
+        self.assertEqual(enviar.call_count, 2)
+        return compra
+
+    @staticmethod
+    def captura(compra, status="COMPLETED", valor="2.00"):
+        return {
+            "id": compra.pedido_paypal,
+            "status": "COMPLETED",
+            "purchase_units": [{
+                "reference_id": compra.pk.hex,
+                "payments": {"captures": [{
+                    "id": "CAPTURA-1", "status": status,
+                    "amount": {"currency_code": "CHF", "value": valor},
+                }]},
+            }],
+        }
+
+    @patch("loja.paypal._enviar")
+    def test_so_liberta_pdf_ao_comprador_apos_captura_confirmada(self, enviar):
+        compra = self.comprar(enviar)
+        confirmar = reverse("loja:confirmar", args=[compra.pk])
+        pdf = reverse("loja:descarregar", args=[compra.pk])
+        biblioteca = reverse("loja:biblioteca")
+        self.assertEqual(self.client.get(pdf).status_code, 404)
+        self.assertEqual(self.client.get(confirmar + "?token=errado").status_code, 404)
+        self.assertContains(self.client.get(confirmar + "?token=PEDIDO-1"), "Confirmar pagamento de teste")
+        self.assertEqual(enviar.call_count, 2)
+
+        enviar.side_effect = [
+            {"access_token": "token-teste"},
+            {"id": "PEDIDO-1", "status": "APPROVED"},
+            self.captura(compra),
+        ]
+        self.assertRedirects(self.client.post(confirmar), biblioteca)
+        self.assertRedirects(self.client.post(confirmar), biblioteca)
+        self.assertEqual(enviar.call_count, 5)
+        self.assertEqual(enviar.call_args.args[:2], ("POST", "/v2/checkout/orders/PEDIDO-1/capture"))
+        compra.refresh_from_db()
+        self.assertEqual(compra.captura_paypal, "CAPTURA-1")
+
+        self.client.logout()
+        self.assertEqual(self.client.get(pdf).status_code, 302)
+        self.client.force_login(self.cliente)
+        self.assertContains(self.client.get(biblioteca), "Descarregar PDF")
+        resposta = self.client.get(pdf)
+        self.assertEqual(resposta["Content-Type"], "application/pdf")
+        self.assertTrue(b"".join(resposta.streaming_content).startswith(b"%PDF-"))
+
+        self.client.force_login(self.outro)
+        self.assertEqual(self.client.post(confirmar).status_code, 404)
+        self.assertEqual(self.client.get(pdf).status_code, 404)
+
+    @patch("loja.paypal._enviar")
+    def test_saldo_pendente_ou_montante_divergente_mantem_pdf_privado(self, enviar):
+        compra = self.comprar(enviar)
+        confirmar = reverse("loja:confirmar", args=[compra.pk])
+        pdf = reverse("loja:descarregar", args=[compra.pk])
+        for resposta in (self.captura(compra, status="PENDING"), self.captura(compra, valor="1.00")):
+            enviar.side_effect = [{"access_token": "token-teste"}, resposta]
+            self.assertEqual(self.client.post(confirmar).status_code, 502)
+            self.assertEqual(self.client.get(pdf).status_code, 404)
+        compra.refresh_from_db()
+        self.assertIsNone(compra.pago_em)
+
+    def test_catalogo_nos_tres_idiomas_e_oculto_quando_desligado(self):
+        for caminho, titulo in (
+            ("/loja/", self.produto.titulo),
+            ("/de/loja/", self.produto.titulo_de),
+            ("/en/loja/", self.produto.titulo_en),
+        ):
+            self.assertContains(self.client.get(caminho), titulo)
+        self.assertContains(self.client.get("/de/loja/"), "Simulierte Zahlungen")
+        self.assertContains(self.client.get("/en/loja/"), "My account")
+        with self.settings(MYCOLAB_LOJA_SANDBOX=False):
+            self.assertEqual(self.client.get("/loja/").status_code, 404)
+            self.assertNotContains(self.client.get("/"), "/loja/")
+
+    def test_criar_conta_terminar_sessao_e_voltar_a_biblioteca(self):
+        self.client.logout()
+        senha = "A7-planta-floresta!92"
+        cadastro = self.client.post(reverse("loja:registar"), {
+            "username": "cliente-novo", "password1": senha, "password2": senha,
+        })
+        self.assertRedirects(cadastro, reverse("loja:catalogo"))
+        self.assertContains(self.client.get("/conta/"), "Ainda não há compras nesta biblioteca.")
+        self.assertRedirects(self.client.post(reverse("loja:sair")), reverse("loja:catalogo"))
+        self.assertEqual(self.client.get("/conta/").status_code, 302)
+        autenticar = self.client.post(reverse("loja:entrar"), {
+            "username": "cliente-novo", "password": senha,
+        })
+        self.assertRedirects(autenticar, reverse("loja:biblioteca"))

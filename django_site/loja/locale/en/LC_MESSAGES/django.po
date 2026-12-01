@@ -1,0 +1,58 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Loja"
+msgstr "Shop"
+
+msgid "Área pessoal"
+msgstr "My account"
+
+msgid "Loja de teste · Pagamentos simulados"
+msgstr "Test shop · Simulated payments"
+
+msgid "Compra cancelada no PayPal."
+msgstr "The purchase was cancelled on PayPal."
+
+msgid "Comprar em teste"
+msgstr "Make a test purchase"
+
+msgid "Entrar para comprar"
+msgstr "Sign in to buy"
+
+msgid "Ainda não há produtos disponíveis."
+msgstr "No products are available yet."
+
+msgid "Iniciar sessão"
+msgstr "Sign in"
+
+msgid "Criar conta"
+msgstr "Create an account"
+
+msgid "A minha biblioteca"
+msgstr "My library"
+
+msgid "Descarregar PDF"
+msgstr "Download PDF"
+
+msgid "Ainda não há compras nesta biblioteca."
+msgstr "There are no purchases in this library yet."
+
+msgid "Ir para a loja"
+msgstr "Go to shop"
+
+msgid "Terminar sessão"
+msgstr "Sign out"
+
+msgid "Confirmar pagamento de teste"
+msgstr "Confirm test payment"
+
+msgid "O pagamento de teste ainda não foi confirmado. Pode tentar novamente."
+msgstr "The test payment has yet to be confirmed. You can try again."
+
+msgid "Confirmar pagamento"
+msgstr "Confirm payment"
+
+msgid "Pagamento temporariamente indisponível"
+msgstr "Payment temporarily unavailable"

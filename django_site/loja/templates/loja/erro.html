@@ -1,0 +1,7 @@
+{% extends "loja/base.html" %}
+{% load i18n %}
+{% block titulo %}{% translate "Pagamento temporariamente indisponível" %} | My-co-Lab{% endblock %}
+{% block loja %}
+    <h1>{% translate "Pagamento temporariamente indisponível" %}</h1>
+    <p><a href="{% url 'loja:catalogo' %}">{% translate "Ir para a loja" %}</a></p>
+{% endblock %}

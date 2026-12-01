@@ -1,0 +1,58 @@
+msgid ""
+msgstr ""
+"Language: de\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Loja"
+msgstr "Shop"
+
+msgid "Área pessoal"
+msgstr "Mein Konto"
+
+msgid "Loja de teste · Pagamentos simulados"
+msgstr "Testshop · Simulierte Zahlungen"
+
+msgid "Compra cancelada no PayPal."
+msgstr "Der Kauf wurde bei PayPal abgebrochen."
+
+msgid "Comprar em teste"
+msgstr "Testkauf starten"
+
+msgid "Entrar para comprar"
+msgstr "Zum Kaufen anmelden"
+
+msgid "Ainda não há produtos disponíveis."
+msgstr "Es sind noch keine Produkte verfügbar."
+
+msgid "Iniciar sessão"
+msgstr "Anmelden"
+
+msgid "Criar conta"
+msgstr "Konto erstellen"
+
+msgid "A minha biblioteca"
+msgstr "Meine Bibliothek"
+
+msgid "Descarregar PDF"
+msgstr "PDF herunterladen"
+
+msgid "Ainda não há compras nesta biblioteca."
+msgstr "In dieser Bibliothek sind noch keine Käufe vorhanden."
+
+msgid "Ir para a loja"
+msgstr "Zum Shop"
+
+msgid "Terminar sessão"
+msgstr "Abmelden"
+
+msgid "Confirmar pagamento de teste"
+msgstr "Testzahlung bestätigen"
+
+msgid "O pagamento de teste ainda não foi confirmado. Pode tentar novamente."
+msgstr "Die Testzahlung wurde noch nicht bestätigt. Ein neuer Versuch ist möglich."
+
+msgid "Confirmar pagamento"
+msgstr "Zahlung bestätigen"
+
+msgid "Pagamento temporariamente indisponível"
+msgstr "Zahlung vorübergehend nicht verfügbar"

@@ -6,4 +6,8 @@
     <li><a href="{% url 'editorial:cogumelos' %}"{% if secao == 'cogumelos' %} aria-current="{% if ficha %}location{% else %}page{% endif %}"{% endif %}>{% translate "Cogumelos" %}</a></li>
     <li><a href="{% url 'editorial:cultivo' %}"{% if secao == 'cultivo' %} aria-current="{% if ficha %}location{% else %}page{% endif %}"{% endif %}>{% translate "Cultivo" %}</a></li>
     <li><a href="{% url 'editorial:mycobox' %}"{% if secao == 'mycobox' %} aria-current="page"{% endif %}>MycoBox</a></li>
+    {% if loja_sandbox %}
+        <li><a href="{% url 'loja:catalogo' %}"{% if secao == 'loja' %} aria-current="page"{% endif %}>{% translate "Loja" %}</a></li>
+        <li><a href="{% url 'loja:biblioteca' %}"{% if secao == 'biblioteca' %} aria-current="page"{% endif %}>{% translate "Área pessoal" %}</a></li>
+    {% endif %}
 </ul>

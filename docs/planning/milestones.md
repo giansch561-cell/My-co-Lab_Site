@@ -71,8 +71,8 @@ A análise de visitas e o vídeo promocional ficam na lista de retoma. Os avisos
 - [x] Criar a conta empresarial PayPal do My-co-Lab separada da conta pessoal, em CHF.
 - [x] Confirmar as contas Sandbox de comprador e vendedor. Validar as credenciais da aplicação de teste a partir do Raspberry Pi do site em 1 de dezembro de 2026.
 - [ ] Escolher e confirmar um IBAN para receber as transferências da conta empresarial. A conta bancária do ordenado está associada ao PayPal pessoal.
-- [ ] Criar no Django a página do primeiro PDF, a conta de cliente e a biblioteca pessoal.
-- [ ] Ligar o pagamento de teste em CHF. Após confirmação do pagamento, disponibilizar o PDF apenas na conta do comprador. Confirmar que este volta a descarregá-lo depois de iniciar sessão novamente.
+- [x] Implementar no Django o produto de demonstração, a conta de cliente, o pagamento Sandbox em CHF e a biblioteca pessoal. Verificar o acesso privado ao PDF nos testes locais.
+- [ ] Ativar a loja na prévia do Raspberry Pi e completar uma compra no Sandbox. Confirmar que o comprador volta a descarregar o PDF depois de iniciar sessão novamente. [Instalar a loja de demonstração](../../django_site/README.md#loja-de-demonstração-no-raspberry-pi).
 - [ ] Antes de ativar vendas reais, concluir as verificações da conta empresarial e testar o percurso completo do cliente.
 
 ## PDFs pagos para o lançamento

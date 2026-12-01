@@ -1,0 +1,15 @@
+{% extends "loja/base.html" %}
+{% load i18n %}
+{% block titulo %}{% translate "Confirmar pagamento de teste" %} | My-co-Lab{% endblock %}
+{% block loja %}
+    <h1>{% translate "Confirmar pagamento de teste" %}</h1>
+    <p>{{ compra.produto.titulo_localizado }} · <strong>{{ compra.valor }} CHF</strong></p>
+    {% if erro %}
+        <p role="alert">{% translate "O pagamento de teste ainda não foi confirmado. Pode tentar novamente." %}</p>
+    {% endif %}
+    <form method="post" action="{% url 'loja:confirmar' compra.pk %}">
+        {% csrf_token %}
+        <button class="botao" type="submit">{% translate "Confirmar pagamento" %}</button>
+    </form>
+    <p><a href="{% url 'loja:catalogo' %}">{% translate "Ir para a loja" %}</a></p>
+{% endblock %}

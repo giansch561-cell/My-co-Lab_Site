@@ -1,0 +1,9 @@
+{% extends "editorial/base.html" %}
+{% load static i18n %}
+{% block estilos %}
+    <link rel="stylesheet" href="{% static 'loja/loja.css' %}">
+{% endblock %}
+{% block conteudo %}
+    <p class="loja-aviso">{% translate "Loja de teste · Pagamentos simulados" %}</p>
+    {% block loja %}{% endblock %}
+{% endblock %}
