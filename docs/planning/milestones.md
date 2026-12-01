@@ -73,7 +73,7 @@ A análise de visitas e o vídeo promocional ficam na lista de retoma. Os avisos
 - [ ] Escolher e confirmar um IBAN para receber as transferências da conta empresarial. A conta bancária do ordenado está associada ao PayPal pessoal.
 - [x] Implementar no Django o produto de demonstração, a conta de cliente, o pagamento Sandbox em CHF e a biblioteca pessoal. Verificar o acesso privado ao PDF nos testes locais.
 - [x] Ativar a loja na prévia do Raspberry Pi e concluir uma compra de 2 CHF no PayPal Sandbox. Em 1 de dezembro de 2026, o guia apareceu em «A minha biblioteca», com a data da compra e o botão para descarregar o PDF. [Instalar a loja de demonstração](../../django_site/README.md#loja-de-demonstração-no-raspberry-pi).
-- [ ] Na prévia do Raspberry Pi, abrir o PDF de demonstração e confirmar que continua disponível depois de sair e voltar a iniciar sessão.
+- [x] Confirmar a compra numa nova conta de cliente na prévia do Raspberry Pi, voltar a iniciar sessão e descarregar o PDF da biblioteca. Teste concluído em 1 de dezembro de 2026.
 - [ ] Antes de ativar vendas reais, concluir as verificações da conta empresarial e testar o percurso completo do cliente.
 
 ## PDFs pagos para o lançamento
