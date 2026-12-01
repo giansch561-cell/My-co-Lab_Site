@@ -2,7 +2,7 @@
 
 **Data prevista** — 15 de janeiro de 2027
 
-**Estado a 30 de novembro de 2026** — 3 de 7 marcos concluídos
+**Estado a 1 de dezembro de 2026** — 3 de 7 marcos concluídos
 
 - [x] Definir a estrutura, a navegação e a identidade visual.
 - [x] Ter a prévia em Django a funcionar no Raspberry Pi em PT, DE e EN.
@@ -29,7 +29,7 @@
 
 A reserva editorial fica em pausa e o primeiro guia pode avançar já. A meta de 12 artigos mantém-se para quando se retomar a reserva. Se a prévia por HTTPS ainda não estiver pronta a 3 de janeiro, dar prioridade à publicação e rever em conjunto o que cabe na última semana.
 
-Registar novas ideias na [lista de retoma](ideas.md). A loja completa, a área privada e o vídeo promocional ficam para depois do lançamento. A afinação da GrowBox pode avançar em sessões próprias, antes de se iniciar o Projeto 2.
+Registar novas ideias na [lista de retoma](ideas.md). A loja inicial e a biblioteca pessoal entram no plano comercial. Funcionalidades adicionais da conta e o vídeo promocional ficam para depois do lançamento. A afinação da GrowBox pode avançar em sessões próprias, antes de se iniciar o Projeto 2.
 
 ## Trabalhos até à publicação
 
@@ -64,7 +64,16 @@ A decisão sobre domínio e alojamento pode ser preparada enquanto a produção 
 - [ ] Corrigir os problemas que impedem a publicação e guardar uma cópia final.
 - [ ] A 15 de janeiro, publicar pelo domínio oficial, repetir as verificações principais, submeter o sitemap e partilhar o link com os primeiros conhecidos. Recolher as primeiras opiniões.
 
-A loja completa, a área pessoal, a análise de visitas e o vídeo promocional ficam na lista de retoma. Se houver venda no lançamento, fica por escolher o canal de pagamento e entrega. Os avisos por e-mail da reserva continuam em pausa.
+A análise de visitas e o vídeo promocional ficam na lista de retoma. Os avisos por e-mail da reserva continuam em pausa.
+
+## Loja inicial e PayPal
+
+- [x] Criar a conta empresarial PayPal do My-co-Lab separada da conta pessoal, em CHF.
+- [x] Confirmar as contas Sandbox de comprador e vendedor. Validar as credenciais da aplicação de teste a partir do Raspberry Pi do site em 1 de dezembro de 2026.
+- [ ] Escolher e confirmar um IBAN para receber as transferências da conta empresarial. A conta bancária do ordenado está associada ao PayPal pessoal.
+- [ ] Criar no Django a página do primeiro PDF, a conta de cliente e a biblioteca pessoal.
+- [ ] Ligar o pagamento de teste em CHF. Após confirmação do pagamento, disponibilizar o PDF apenas na conta do comprador. Confirmar que este volta a descarregá-lo depois de iniciar sessão novamente.
+- [ ] Antes de ativar vendas reais, concluir as verificações da conta empresarial e testar o percurso completo do cliente.
 
 ## PDFs pagos para o lançamento
 
