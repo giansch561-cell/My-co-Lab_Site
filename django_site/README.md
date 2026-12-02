@@ -141,10 +141,17 @@ guardar um endereço em **A minha biblioteca → E-mail de recuperação** e
 confirmá-lo com a palavra-passe atual.
 
 Em **Iniciar sessão**, a ligação de recuperação usa o serviço de e-mail
-configurado no Django. Para testar a entrega no Raspberry Pi, o serviço
-`mycolab-preview.service` precisa das definições SMTP e da credencial
-`smtp-password` quando o remetente exige autenticação. Usa um endereço teu
-de teste e abre a ligação numa janela com acesso ao endereço do site.
+configurado no Django. Para usar o Gmail do projeto no Raspberry Pi, cria uma
+palavra-passe de aplicação com a verificação em dois passos ativa. No terminal
+ligado a `reddevil@myco-site`, a partir de `django_site`, executa:
+
+```bash
+bash deploy/configurar-email-loja.sh contact.mycolab@gmail.com
+```
+
+O comando testa a autenticação SMTP antes de instalar a credencial do serviço
+`mycolab-preview.service`. Para confirmar a entrega, pede uma ligação para
+o endereço da conta de teste e abre-a numa janela com acesso ao endereço do site.
 
 ## Idiomas
 
