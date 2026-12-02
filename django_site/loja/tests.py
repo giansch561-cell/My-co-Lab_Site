@@ -7,6 +7,7 @@ from django.contrib.auth import get_user_model
 from django.core.management import call_command
 from django.test import TestCase, override_settings
 from django.urls import reverse
+from django.utils.translation import override
 
 from .models import Compra, Produto
 
@@ -131,3 +132,10 @@ class PagamentoSandboxTests(TestCase):
             "username": "cliente-novo", "password": senha,
         })
         self.assertRedirects(autenticar, reverse("loja:biblioteca"))
+        with override("pt-pt"):
+            for caminho, indicacao in (
+                ("/conta/", "Sessão iniciada como cliente-novo"),
+                ("/de/conta/", "Angemeldet als cliente-novo"),
+                ("/en/conta/", "Signed in as cliente-novo"),
+            ):
+                self.assertContains(self.client.get(caminho), indicacao)

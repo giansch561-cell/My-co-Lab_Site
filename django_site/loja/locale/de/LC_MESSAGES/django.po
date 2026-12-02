@@ -33,6 +33,10 @@ msgstr "Konto erstellen"
 msgid "A minha biblioteca"
 msgstr "Meine Bibliothek"
 
+#, python-format
+msgid "Sessão iniciada como %(utilizador)s"
+msgstr "Angemeldet als %(utilizador)s"
+
 msgid "Descarregar PDF"
 msgstr "PDF herunterladen"
 

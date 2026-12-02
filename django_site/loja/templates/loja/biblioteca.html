@@ -3,6 +3,7 @@
 {% block titulo %}{% translate "A minha biblioteca" %} | My-co-Lab{% endblock %}
 {% block loja %}
     <h1>{% translate "A minha biblioteca" %}</h1>
+    <p class="loja-conta">{% blocktranslate with utilizador=user.get_username %}Sessão iniciada como {{ utilizador }}{% endblocktranslate %}</p>
     <ul class="loja-biblioteca">
         {% for compra in compras %}
             <li>

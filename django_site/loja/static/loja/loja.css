@@ -49,6 +49,10 @@
     margin-top: .35rem;
 }
 
+.loja-conta {
+    overflow-wrap: anywhere;
+}
+
 .loja-biblioteca {
     max-width: 60rem;
     margin: 0 0 1.25rem;
