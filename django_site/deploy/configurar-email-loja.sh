@@ -10,11 +10,18 @@ fi
 cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.."
 IFS= read -r -s -p 'Palavra-passe de aplicação do Gmail: ' mycolab_loja_app_pass </dev/tty
 printf '\n'
-mycolab_loja_app_pass=${mycolab_loja_app_pass//[[:space:]]/}
-if [[ ! "$mycolab_loja_app_pass" =~ ^[[:alnum:]]{16}$ ]]; then
-    printf '%s\n' 'A palavra-passe de aplicação deve ter 16 caracteres, sem espaços.' >&2
-    exit 1
-fi
+mycolab_loja_app_pass=$(printf '%s' "$mycolab_loja_app_pass" | .venv/bin/python -c '
+import re
+import sys
+
+entrada = sys.stdin.read()
+senha = "".join(caractere for caractere in entrada
+                if not caractere.isspace() and caractere not in "\u200b\ufeff")
+if not re.fullmatch(r"[A-Za-z0-9]{16}", senha):
+    print(f"Foram recebidos {len(senha)} caracteres após retirar os espaços.", file=sys.stderr)
+    raise SystemExit("Copia apenas os quatro grupos do código gerado pelo Google.")
+sys.stdout.write(senha)
+')
 
 printf '%s' "$mycolab_loja_app_pass" | .venv/bin/python -c '
 import smtplib
