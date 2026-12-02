@@ -48,7 +48,7 @@ A decisão sobre domínio e alojamento pode ser preparada enquanto a produção 
 - [ ] Decidir se basta mostrar o e-mail de contacto ou se se inclui uma página de contacto. Rever a informação de privacidade aplicável à versão que será publicada.
 - [ ] Retomar a reserva quando combinado. Confirmar «O que é uma micorriza?» no Django e preencher os horários em falta até perfazer três artigos por semana durante quatro semanas.
 - [ ] Acabar o guia e a primeira ficha paga até ao lançamento. Rever fontes, imagens e legibilidade no telemóvel.
-- [ ] Documentar a segunda frutificação do Projeto 1 com datas, fotografias e notas. Preparar um artigo curto em PT, DE e EN, ligado ao registo da primeira frutificação. Acrescentar ao guia uma nota sobre o que foi observado, quando o ciclo estiver documentado.
+- [ ] Documentar a segunda frutificação do Projeto 1 com datas, fotografias e notas. Preparar um artigo curto em PT, DE e EN, ligado ao registo da primeira frutificação. A nota no guia já inclui a fotografia e o peso da segunda colheita, de 86 g em fresco, a 2 de dezembro de 2026 às 21h15. O artigo e o timelapse final estão em preparação.
 
 ### 3. Preparar a versão pública
 
@@ -80,7 +80,7 @@ A análise de visitas e o vídeo promocional ficam na lista de retoma. Os avisos
 
 ## PDFs pagos para o lançamento
 
-1. **Guia de cultivo de cogumelos-ostra num saco pronto.** O rascunho em português inclui a sequência da abertura à primeira colheita, três fotografias do Projeto 1 e uma folha de acompanhamento. Faltam confirmar os dados da segunda colheita, rever o texto e preparar a edição final. [Rascunho do guia](../guides/cogumelo-ostra-saco-pronto.md).
+1. **Guia de cultivo de cogumelos-ostra num saco pronto.** O rascunho em português inclui a sequência da abertura à primeira colheita, três fotografias da primeira frutificação, uma folha de acompanhamento e o registo fotográfico da segunda colheita. Faltam rever o texto e preparar a edição final. [Rascunho do guia](../guides/cogumelo-ostra-saco-pronto.md).
 2. **Ficha detalhada de cogumelo-ostra.** Proposta para o primeiro PDF curto, com características, habitat, imagens e fontes. Manter a ficha breve gratuita no site e usar o modelo da ficha paga nas próximas espécies. Avaliar 1–2 CHF por ficha como preço inicial. O preço do guia e o meio de venda ficam por decidir.
 
 ## GrowBox e próximo cultivo

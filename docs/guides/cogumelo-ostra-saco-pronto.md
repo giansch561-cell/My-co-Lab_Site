@@ -30,6 +30,12 @@ Olha para os chapéus maiores de perfil. Uma boa altura para colher é quando j�
 
 Vê se o fabricante do teu kit indica como preparar o bloco depois da primeira colheita. Se voltares a usar o bloco, regista o que fizeste e em que data. Usa uma nova linha para os primeiros primórdios, outra para a colheita e anota o peso à parte. Assim consegues comparar o intervalo entre colheitas e o peso de cada uma.
 
+### Segunda colheita na MycoBox
+
+No Projeto 1, o mesmo bloco voltou a frutificar. No timelapse, já se vê um pequeno primórdio a 28 de novembro de 2026. A segunda colheita foi feita a **2 de dezembro de 2026, às 21h15** (hora da Suíça), e pesou **86 g em fresco**. A fotografia mostra o cacho colhido ao lado de uma régua.
+
+![Cacho de cogumelos-ostra da segunda colheita da MycoBox, fotografado de perfil ao lado de uma régua.](../images/segunda-colheita-cogumelo-ostra.webp)
+
 ## 5. Folha de acompanhamento
 
 **Kit e fabricante** ____________________  **Local de cultivo** ____________________
@@ -48,5 +54,5 @@ Vê se o fabricante do teu kit indica como preparar o bloco depois da primeira c
 
 - Confirmar o fabricante e o modelo usados no Projeto 1 com a embalagem ou o manual. Se o guia incluir instruções específicas desse kit, citar a versão do manual que as acompanha.
 - O [registo da primeira frutificação](../articles/primeira-frutificacao-cogumelo-ostra.md) confirma as três fotografias. Confirmar a data da primeira colheita e procurar o peso no registo original.
-- As fotografias de 1 de dezembro de 2026 mostram a segunda frutificação ainda no bloco. Confirmar a data da colheita, o peso se foi medido e o que se fez ao bloco entre os dois ciclos antes de fechar a nota de campo.
+- Confirmar o que se fez ao bloco entre a primeira e a segunda colheita.
 - Rever o texto em português e preparar as versões alemã e inglesa antes de paginar e verificar o PDF no telemóvel.
