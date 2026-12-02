@@ -60,3 +60,64 @@ msgstr "Zahlung bestätigen"
 
 msgid "Pagamento temporariamente indisponível"
 msgstr "Zahlung vorübergehend nicht verfügbar"
+
+msgid "E-mail de recuperação"
+msgstr "E-Mail für die Passwort-Wiederherstellung"
+
+msgid "Palavra-passe atual"
+msgstr "Aktuelles Passwort"
+
+msgid "A palavra-passe atual está incorreta."
+msgstr "Das aktuelle Passwort ist falsch."
+
+msgid "E-mail de recuperação guardado."
+msgstr "Die E-Mail-Adresse für die Wiederherstellung wurde gespeichert."
+
+msgid "Guardar e-mail"
+msgstr "E-Mail speichern"
+
+msgid "Esqueceu-se da palavra-passe?"
+msgstr "Passwort vergessen?"
+
+msgid "Recuperar palavra-passe"
+msgstr "Passwort zurücksetzen"
+
+msgid "Enviar ligação"
+msgstr "Link senden"
+
+msgid "Pedido recebido"
+msgstr "Anfrage erhalten"
+
+msgid "Se existir uma conta de cliente com esse e-mail, será enviada uma ligação de recuperação."
+msgstr "Wenn ein Kundenkonto mit dieser E-Mail-Adresse existiert, wird ein Link zum Zurücksetzen des Passworts gesendet."
+
+msgid "Escolher nova palavra-passe"
+msgstr "Neues Passwort wählen"
+
+msgid "Guardar palavra-passe"
+msgstr "Passwort speichern"
+
+msgid "Palavra-passe atualizada"
+msgstr "Passwort aktualisiert"
+
+msgid "Já se pode iniciar sessão com a nova palavra-passe."
+msgstr "Die Anmeldung mit dem neuen Passwort ist jetzt möglich."
+
+msgid "A ligação expirou ou já foi utilizada."
+msgstr "Der Link ist abgelaufen oder wurde bereits verwendet."
+
+msgid "Pedir nova ligação"
+msgstr "Neuen Link anfordern"
+
+msgid "Recuperar a palavra-passe do My-co-Lab"
+msgstr "Passwort für My-co-Lab zurücksetzen"
+
+#, python-format
+msgid "Foi pedida a recuperação da palavra-passe da conta %(utilizador)s no My-co-Lab."
+msgstr "Für das Konto %(utilizador)s bei My-co-Lab wurde ein neues Passwort angefordert."
+
+msgid "Para escolher uma nova palavra-passe, abre-se esta ligação."
+msgstr "Über diesen Link lässt sich ein neues Passwort wählen."
+
+msgid "Se o pedido foi inesperado, pode ignorar-se este e-mail."
+msgstr "Wenn Sie keine Anfrage gestellt haben, können Sie diese E-Mail ignorieren."

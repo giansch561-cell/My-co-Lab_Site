@@ -1,0 +1,8 @@
+{% extends "loja/base.html" %}
+{% load i18n %}
+{% block titulo %}{{ titulo_pagina }} | My-co-Lab{% endblock %}
+{% block loja %}
+    <h1>{{ titulo_pagina }}</h1>
+    <p>{{ texto }}</p>
+    <a href="{% url 'loja:entrar' %}">{% translate "Iniciar sessão" %}</a>
+{% endblock %}

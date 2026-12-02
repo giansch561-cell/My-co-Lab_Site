@@ -2,11 +2,14 @@ from io import StringIO
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
+from urllib.parse import urlsplit
 
 from django.contrib.auth import get_user_model
+from django.core import mail
 from django.core.management import call_command
 from django.test import TestCase, override_settings
 from django.urls import reverse
+from django.utils import timezone
 from django.utils.translation import override
 
 from .models import Compra, Produto
@@ -122,9 +125,11 @@ class PagamentoSandboxTests(TestCase):
         self.client.logout()
         senha = "A7-planta-floresta!92"
         cadastro = self.client.post(reverse("loja:registar"), {
-            "username": "cliente-novo", "password1": senha, "password2": senha,
+            "username": "cliente-novo", "email": "cliente@example.com",
+            "password1": senha, "password2": senha,
         })
         self.assertRedirects(cadastro, reverse("loja:catalogo"))
+        self.assertEqual(get_user_model().objects.get(username="cliente-novo").email, "cliente@example.com")
         self.assertContains(self.client.get("/conta/"), "Ainda não há compras nesta biblioteca.")
         self.assertRedirects(self.client.post(reverse("loja:sair")), reverse("loja:catalogo"))
         self.assertEqual(self.client.get("/conta/").status_code, 302)
@@ -139,3 +144,56 @@ class PagamentoSandboxTests(TestCase):
                 ("/en/conta/", "Signed in as cliente-novo"),
             ):
                 self.assertContains(self.client.get(caminho), indicacao)
+
+    def test_recuperar_conta_antiga_preserva_compra_e_invalida_ligacao(self):
+        senha_antiga = "Y2!bosque-musgo-86"
+        senha_nova = "Algo-diferente!72"
+        self.cliente.set_password(senha_antiga)
+        self.cliente.save(update_fields=["password"])
+        self.client.force_login(self.cliente)
+        Compra.objects.create(
+            cliente=self.cliente, produto=self.produto, valor=self.produto.preco,
+            captura_paypal="EXEMPLO-PAGO", pago_em=timezone.now(),
+        )
+        email_url = reverse("loja:email_recuperacao")
+        email = "comprador@example.com"
+        self.assertContains(self.client.post(email_url, {
+            "email": email, "palavra_passe_atual": "incorreta",
+        }), "A palavra-passe atual está incorreta.")
+        self.cliente.refresh_from_db()
+        self.assertEqual(self.cliente.email, "")
+        self.assertRedirects(self.client.post(email_url, {
+            "email": email, "palavra_passe_atual": senha_antiga,
+        }), email_url)
+        self.client.logout()
+
+        with override("pt-pt"):
+            resposta = self.client.post("/de/conta/recuperar/", {"email": email}, secure=True)
+            self.assertRedirects(resposta, "/de/conta/recuperar/enviado/", fetch_redirect_response=False)
+            mensagem, = mail.outbox
+            self.assertEqual(mensagem.to, [email])
+            self.assertEqual(mensagem.subject, "Passwort für My-co-Lab zurücksetzen")
+            self.assertIn(self.cliente.username, mensagem.body)
+            url = next(linha for linha in mensagem.body.splitlines() if linha.startswith("https://testserver/"))
+            caminho = urlsplit(url).path
+            self.assertTrue(caminho.startswith("/de/conta/recuperar/"))
+            redirecao = self.client.get(caminho, secure=True)
+            self.assertEqual(redirecao.status_code, 302)
+            self.assertContains(self.client.get(redirecao.url, secure=True), "Neues Passwort wählen")
+            resposta = self.client.post(redirecao.url, {
+                "new_password1": senha_nova, "new_password2": senha_nova,
+            }, secure=True)
+            self.assertRedirects(resposta, "/de/conta/recuperar/concluido/", fetch_redirect_response=False)
+            self.assertContains(self.client.get(caminho, secure=True), "Der Link ist abgelaufen")
+            self.assertFalse(self.client.login(username=self.cliente.username, password=senha_antiga))
+            self.assertTrue(self.client.login(username=self.cliente.username, password=senha_nova))
+            self.assertContains(self.client.get("/conta/"), "Descarregar PDF")
+
+    def test_recuperacao_ignora_administradores_e_enderecos_desconhecidos(self):
+        get_user_model().objects.create_superuser("admin-loja", "admin@example.com", "A7-teste-musgo!85")
+        self.client.logout()
+        with override("pt-pt"):
+            for email in ("admin@example.com", "desconhecido@example.com"):
+                resposta = self.client.post("/en/conta/recuperar/", {"email": email})
+                self.assertRedirects(resposta, "/en/conta/recuperar/enviado/")
+            self.assertEqual(len(mail.outbox), 0)

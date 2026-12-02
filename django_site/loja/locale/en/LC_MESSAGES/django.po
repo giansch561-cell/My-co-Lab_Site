@@ -60,3 +60,64 @@ msgstr "Confirm payment"
 
 msgid "Pagamento temporariamente indisponível"
 msgstr "Payment temporarily unavailable"
+
+msgid "E-mail de recuperação"
+msgstr "Recovery email"
+
+msgid "Palavra-passe atual"
+msgstr "Current password"
+
+msgid "A palavra-passe atual está incorreta."
+msgstr "The current password is incorrect."
+
+msgid "E-mail de recuperação guardado."
+msgstr "Recovery email saved."
+
+msgid "Guardar e-mail"
+msgstr "Save email"
+
+msgid "Esqueceu-se da palavra-passe?"
+msgstr "Forgot your password?"
+
+msgid "Recuperar palavra-passe"
+msgstr "Reset password"
+
+msgid "Enviar ligação"
+msgstr "Send reset link"
+
+msgid "Pedido recebido"
+msgstr "Request received"
+
+msgid "Se existir uma conta de cliente com esse e-mail, será enviada uma ligação de recuperação."
+msgstr "If a customer account exists with this email address, a password reset link will be sent."
+
+msgid "Escolher nova palavra-passe"
+msgstr "Choose a new password"
+
+msgid "Guardar palavra-passe"
+msgstr "Save password"
+
+msgid "Palavra-passe atualizada"
+msgstr "Password updated"
+
+msgid "Já se pode iniciar sessão com a nova palavra-passe."
+msgstr "You can now sign in with your new password."
+
+msgid "A ligação expirou ou já foi utilizada."
+msgstr "This link has expired or has already been used."
+
+msgid "Pedir nova ligação"
+msgstr "Request a new link"
+
+msgid "Recuperar a palavra-passe do My-co-Lab"
+msgstr "Reset your My-co-Lab password"
+
+#, python-format
+msgid "Foi pedida a recuperação da palavra-passe da conta %(utilizador)s no My-co-Lab."
+msgstr "A password reset was requested for the account %(utilizador)s at My-co-Lab."
+
+msgid "Para escolher uma nova palavra-passe, abre-se esta ligação."
+msgstr "Open this link to choose a new password."
+
+msgid "Se o pedido foi inesperado, pode ignorar-se este e-mail."
+msgstr "If you did not request this, you can ignore this email."

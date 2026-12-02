@@ -1,18 +1,24 @@
 from functools import wraps
 
 from django.conf import settings
+from django.contrib import messages
 from django.contrib.auth import login
 from django.contrib.auth.decorators import login_required
-from django.contrib.auth.forms import UserCreationForm
-from django.contrib.auth.views import LoginView, LogoutView
+from django.contrib.auth.views import (
+    LoginView, LogoutView, PasswordResetCompleteView, PasswordResetConfirmView,
+    PasswordResetDoneView, PasswordResetView,
+)
 from django.http import FileResponse, Http404
 from django.shortcuts import get_object_or_404, redirect, render
-from django.urls import reverse
+from django.urls import reverse, reverse_lazy
 from django.utils import timezone
+from django.utils.translation import gettext_lazy as _
 from django.views.decorators.cache import never_cache
+from django.views.decorators.debug import sensitive_post_parameters
 from django.views.decorators.http import require_POST, require_safe, require_http_methods
 
 from . import paypal
+from .forms import EmailRecuperacaoForm, RecuperarPalavraPasseForm, RegistoClienteForm
 from .models import Compra, Produto
 
 
@@ -29,14 +35,48 @@ cliente = login_required(login_url="loja:entrar")
 
 entrar = sandbox(LoginView.as_view(template_name="loja/entrar.html", next_page="loja:biblioteca"))
 sair = sandbox(LogoutView.as_view(next_page="loja:catalogo"))
+recuperar = sandbox(PasswordResetView.as_view(
+    form_class=RecuperarPalavraPasseForm,
+    template_name="loja/recuperar.html",
+    email_template_name="loja/emails/recuperar.txt",
+    subject_template_name="loja/emails/assunto_recuperar.txt",
+    success_url=reverse_lazy("loja:recuperar_enviado"),
+    extra_context={
+        "titulo_pagina": _("Recuperar palavra-passe"),
+        "acao": _("Enviar ligação"),
+    },
+))
+recuperar_enviado = sandbox(PasswordResetDoneView.as_view(
+    template_name="loja/recuperar_estado.html",
+    extra_context={
+        "titulo_pagina": _("Pedido recebido"),
+        "texto": _("Se existir uma conta de cliente com esse e-mail, será enviada uma ligação de recuperação."),
+    },
+))
+recuperar_confirmar = sandbox(PasswordResetConfirmView.as_view(
+    template_name="loja/recuperar.html",
+    success_url=reverse_lazy("loja:recuperar_concluido"),
+    extra_context={
+        "titulo_pagina": _("Escolher nova palavra-passe"),
+        "acao": _("Guardar palavra-passe"),
+    },
+))
+recuperar_concluido = sandbox(PasswordResetCompleteView.as_view(
+    template_name="loja/recuperar_estado.html",
+    extra_context={
+        "titulo_pagina": _("Palavra-passe atualizada"),
+        "texto": _("Já se pode iniciar sessão com a nova palavra-passe."),
+    },
+))
 
 
 @sandbox
 @never_cache
+@sensitive_post_parameters("password1", "password2")
 def registar(request):
     if request.user.is_authenticated:
         return redirect("loja:biblioteca")
-    formulario = UserCreationForm(request.POST if request.method == "POST" else None)
+    formulario = RegistoClienteForm(request.POST if request.method == "POST" else None)
     if request.method == "POST" and formulario.is_valid():
         login(request, formulario.save())
         return redirect("loja:catalogo")
@@ -60,6 +100,24 @@ def biblioteca(request):
         "secao": "biblioteca",
         "compras": compras.select_related("produto").order_by("-pago_em"),
     })
+
+
+@sandbox
+@cliente
+@never_cache
+@require_http_methods(["GET", "HEAD", "POST"])
+@sensitive_post_parameters("palavra_passe_atual")
+def email_recuperacao(request):
+    utilizador = request.user
+    if utilizador.is_staff or utilizador.is_superuser:
+        raise Http404
+    formulario = EmailRecuperacaoForm(utilizador, request.POST if request.method == "POST" else None)
+    if request.method == "POST" and formulario.is_valid():
+        utilizador.email = formulario.cleaned_data["email"]
+        utilizador.save(update_fields=["email"])
+        messages.success(request, _("E-mail de recuperação guardado."))
+        return redirect("loja:email_recuperacao")
+    return render(request, "loja/email_recuperacao.html", {"form": formulario, "secao": "biblioteca"})
 
 
 @sandbox

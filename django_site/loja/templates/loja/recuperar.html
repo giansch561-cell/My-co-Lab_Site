@@ -1,0 +1,17 @@
+{% extends "loja/base.html" %}
+{% load i18n %}
+{% block titulo %}{{ titulo_pagina }} | My-co-Lab{% endblock %}
+{% block loja %}
+    <h1>{{ titulo_pagina }}</h1>
+    {% if form %}
+        <form class="loja-formulario" method="post">
+            {% csrf_token %}
+            {{ form.as_p }}
+            <button class="botao" type="submit">{{ acao }}</button>
+        </form>
+    {% else %}
+        <p>{% translate "A ligação expirou ou já foi utilizada." %}</p>
+        <a href="{% url 'loja:recuperar' %}">{% translate "Pedir nova ligação" %}</a>
+    {% endif %}
+    <p><a href="{% url 'loja:entrar' %}">{% translate "Iniciar sessão" %}</a></p>
+{% endblock %}

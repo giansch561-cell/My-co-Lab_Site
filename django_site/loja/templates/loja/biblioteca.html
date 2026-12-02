@@ -19,6 +19,9 @@
     </ul>
     <div class="loja-acoes">
         <a href="{% url 'loja:catalogo' %}">{% translate "Ir para a loja" %}</a>
+        {% if not user.is_staff and not user.is_superuser %}
+            <a href="{% url 'loja:email_recuperacao' %}">{% translate "E-mail de recuperação" %}</a>
+        {% endif %}
         <form method="post" action="{% url 'loja:sair' %}">
             {% csrf_token %}
             <button class="botao" type="submit">{% translate "Terminar sessão" %}</button>

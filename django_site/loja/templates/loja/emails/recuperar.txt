@@ -1,0 +1,9 @@
+{% load i18n %}{% autoescape off %}{% blocktranslate with utilizador=user.get_username %}Foi pedida a recuperação da palavra-passe da conta {{ utilizador }} no My-co-Lab.{% endblocktranslate %}
+
+{% translate "Para escolher uma nova palavra-passe, abre-se esta ligação." %}
+
+{{ protocol }}://{{ domain }}{% url 'loja:recuperar_confirmar' uidb64=uid token=token %}
+
+{% translate "Se o pedido foi inesperado, pode ignorar-se este e-mail." %}
+
+My-co-Lab{% endautoescape %}

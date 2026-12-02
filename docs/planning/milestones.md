@@ -74,6 +74,8 @@ A análise de visitas e o vídeo promocional ficam na lista de retoma. Os avisos
 - [x] Implementar no Django o produto de demonstração, a conta de cliente, o pagamento Sandbox em CHF e a biblioteca pessoal. Verificar o acesso privado ao PDF nos testes locais.
 - [x] Ativar a loja na prévia do Raspberry Pi e concluir uma compra de 2 CHF no PayPal Sandbox. Em 1 de dezembro de 2026, o guia apareceu em «A minha biblioteca», com a data da compra e o botão para descarregar o PDF. [Instalar a loja de demonstração](../../django_site/README.md#loja-de-demonstração-no-raspberry-pi).
 - [x] Confirmar a compra numa nova conta de cliente na prévia do Raspberry Pi, voltar a iniciar sessão e descarregar o PDF da biblioteca. Teste concluído em 1 de dezembro de 2026.
+- [x] Mostrar a conta ativa na biblioteca e implementar a recuperação de palavra-passe em PT, DE e EN. O teste local confirmou que a compra se mantém após recuperar o acesso.
+- [ ] Configurar o envio de e-mail no serviço da loja e testar a receção de uma ligação de recuperação no Raspberry Pi.
 - [ ] Antes de ativar vendas reais, concluir as verificações da conta empresarial e testar o percurso completo do cliente.
 
 ## PDFs pagos para o lançamento

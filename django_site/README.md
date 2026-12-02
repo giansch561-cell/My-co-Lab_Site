@@ -134,6 +134,18 @@ do Git, configura o serviço `mycolab-preview.service` e liga a loja nesse servi
 O ficheiro de teste fica na pasta privada `django_site/pdfs-loja/`. As credenciais
 deste percurso destinam-se ao Sandbox.
 
+### Recuperação da palavra-passe da loja
+
+O registo pede um e-mail de recuperação. Clientes com uma conta anterior podem
+guardar um endereço em **A minha biblioteca → E-mail de recuperação** e
+confirmá-lo com a palavra-passe atual.
+
+Em **Iniciar sessão**, a ligação de recuperação usa o serviço de e-mail
+configurado no Django. Para testar a entrega no Raspberry Pi, o serviço
+`mycolab-preview.service` precisa das definições SMTP e da credencial
+`smtp-password` quando o remetente exige autenticação. Usa um endereço teu
+de teste e abre a ligação numa janela com acesso ao endereço do site.
+
 ## Idiomas
 
 Nos textos informativos, usa-se a terceira pessoa do singular, com formulações
