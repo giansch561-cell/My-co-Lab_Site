@@ -1,18 +1,41 @@
+from base64 import b64encode
 from io import StringIO
 from pathlib import Path
 from tempfile import TemporaryDirectory
-from unittest.mock import patch
+from unittest.mock import call, patch
 from urllib.parse import urlsplit
 
 from django.contrib.auth import get_user_model
 from django.core import mail
 from django.core.management import call_command
-from django.test import TestCase, override_settings
+from django.test import SimpleTestCase, TestCase, override_settings
 from django.urls import reverse
 from django.utils import timezone
 from django.utils.translation import override
 
 from .models import Compra, Produto
+from .smtp import GmailEmailBackend, GmailSMTPSSL
+
+
+class GmailSMTPTests(SimpleTestCase):
+    def test_auth_login_espera_desafios_do_servidor(self):
+        smtp = GmailEmailBackend(host="smtp.gmail.com", use_ssl=True).connection_class()
+        self.assertIsInstance(smtp, GmailSMTPSSL)
+        smtp.esmtp_features["auth"] = "PLAIN LOGIN"
+        passos = [
+            (334, b"VXNlcm5hbWU6"),
+            (334, b"UGFzc3dvcmQ6"),
+            (235, b"Authentication successful"),
+        ]
+        with patch.object(smtp, "ehlo_or_helo_if_needed"), patch.object(smtp, "docmd", side_effect=passos) as enviar:
+            codigo, _ = smtp.login("teste@example.com", "senha-ficticia")
+        self.assertEqual(codigo, 235)
+        self.assertEqual(enviar.call_args_list, [
+            call("AUTH", "LOGIN"),
+            call(b64encode(b"teste@example.com").decode()),
+            call(b64encode(b"senha-ficticia").decode()),
+        ])
+        self.assertFalse(hasattr(smtp, "password"))
 
 
 @override_settings(MYCOLAB_LOJA_SANDBOX=True, MYCOLAB_PAYPAL_CLIENT_ID="teste", MYCOLAB_PAYPAL_SECRET="teste")

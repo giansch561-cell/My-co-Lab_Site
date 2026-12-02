@@ -99,6 +99,7 @@ MYCOLAB_PHOTO_INTERVAL_SECONDS = int(os.environ.get("MYCOLAB_PHOTO_INTERVAL_SECO
 
 MYCOLAB_RESERVA_INICIO = os.environ.get("MYCOLAB_RESERVA_INICIO", "2027-01-22")
 MYCOLAB_AVISOS_EMAIL = os.environ.get("MYCOLAB_AVISOS_EMAIL", "")
+EMAIL_BACKEND = os.environ.get("MYCOLAB_EMAIL_BACKEND", "django.core.mail.backends.smtp.EmailBackend")
 EMAIL_HOST = os.environ.get("MYCOLAB_SMTP_HOST", "localhost")
 EMAIL_PORT = int(os.environ.get("MYCOLAB_SMTP_PORT", "25"))
 EMAIL_USE_TLS = os.environ.get("MYCOLAB_SMTP_TLS", "0") == "1"
