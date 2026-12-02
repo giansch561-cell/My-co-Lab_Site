@@ -80,7 +80,7 @@ A análise de visitas e o vídeo promocional ficam na lista de retoma. Os avisos
 
 ## PDFs pagos para o lançamento
 
-1. **Guia de cultivo de cogumelos-ostra num saco pronto.** Preparar um guia com a sequência da abertura à primeira colheita, fotografias próprias, uma folha de acompanhamento e uma nota sobre a segunda frutificação com os resultados do Projeto 1. [Notas para o guia](ideas.md#guia-de-cultivo-de-cogumelo-ostra-num-saco-pronto).
+1. **Guia de cultivo de cogumelos-ostra num saco pronto.** O rascunho em português inclui a sequência da abertura à primeira colheita, três fotografias do Projeto 1 e uma folha de acompanhamento. Faltam confirmar os dados da segunda colheita, rever o texto e preparar a edição final. [Rascunho do guia](../guides/cogumelo-ostra-saco-pronto.md).
 2. **Ficha detalhada de cogumelo-ostra.** Proposta para o primeiro PDF curto, com características, habitat, imagens e fontes. Manter a ficha breve gratuita no site e usar o modelo da ficha paga nas próximas espécies. Avaliar 1–2 CHF por ficha como preço inicial. O preço do guia e o meio de venda ficam por decidir.
 
 ## GrowBox e próximo cultivo
