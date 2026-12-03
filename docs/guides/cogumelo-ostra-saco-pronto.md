@@ -1,18 +1,24 @@
 # Cultivar cogumelos-ostra num saco pronto
 
-*Primeiro rascunho em português para o guia My-co-Lab.*
+*Rascunho em português para o guia My-co-Lab.*
 
 ## 1. Preparar o saco
 
-Começa com um kit de **cogumelo-ostra (*Pleurotus ostreatus*)** que indique que o bloco está pronto a frutificar. Num saco pronto, o micélio já cresceu pelo substrato. Vais acompanhar a fase em que aparecem e crescem os cogumelos.
+Escolhe um kit de **cogumelo-ostra (*Pleurotus ostreatus*)** cujo bloco esteja pronto a frutificar. Num kit destes, o micélio já colonizou o substrato, o material de que o fungo se alimenta. Em casa, o teu trabalho começa por criar as condições para que o bloco produza cogumelos. Confirma nas instruções quando e onde abrir o saco. [1, pp. 136–137; 2, p. 36]
 
-Prepara o kit, as suas instruções e um local com luz indireta. Se o fabricante recomendar pulverizar a abertura, deixa também um borrifador à mão. Usa uma balança se quiseres comparar o peso das colheitas.
-
-Faz a abertura indicada no manual do teu kit. Escreve a data na folha de registo e tira uma fotografia. Essa imagem vai servir de referência quando surgirem as primeiras mudanças.
+Prepara um local com luz indireta, afastado do sol direto e de fontes de calor. Faz a abertura indicada pelo fabricante, aponta a data e tira uma fotografia de referência. Se o kit recomendar pulverizar a abertura, prepara um borrifador.
 
 ## 2. Acompanhar o crescimento
 
-Observa a abertura todos os dias e mantém os cuidados indicados pelo fabricante. Anota quando vês os primeiros **primórdios**, os pequenos grupos que antecedem os cogumelos. Quando começarem a abrir os chapéus, tira uma fotografia de lado para conseguires comparar a forma das bordas com a do dia anterior.
+Observa a abertura do saco todos os dias. Quando vires pequenas saliências, regista a data. São os **primórdios**, que vão dar origem aos cogumelos. Tira fotografias de lado, de preferência do mesmo ângulo, para veres como as margens dos chapéus se vão abrindo.
+
+Durante a frutificação, acompanha três condições:
+
+- **Humidade.** Procura manter a humidade junto do bloco conforme as instruções do kit. Se usares a MycoBox, regista a humidade perto do bloco. Esse valor diz-te mais sobre as condições do cultivo do que uma leitura feita no resto do quarto.
+- **Renovação do ar.** A abertura do saco precisa de receber ar fresco. Se os pés ficarem compridos e os chapéus pequenos ou em forma de funil, vale a pena verificar primeiro se as entradas e saídas de ar estão livres. Krämer e Englbrecht também apontam a falta de luz como causa possível de pés alongados.
+- **Luz.** Mantém alguma luz indireta durante o crescimento. Se o cacho se desenvolver com aspeto de coral, verifica a luz juntamente com a ventilação.
+
+Krämer e Englbrecht descrevem estas condições para o cultivo em casa. Borges explica como a ventilação ajuda a remover o CO₂ acumulado e distingue as condições da incubação das da frutificação. [1, pp. 33, 36 e 42; 3, pp. 82–84]
 
 Na primeira experiência do My-co-Lab, o dia 0 marcou o início do registo na MycoBox. No dia 12 já se via um grupo de primórdios. No dia 14 os chapéus estavam abertos. Usa as imagens para comparar as fases do teu cultivo, porque o ritmo varia com o kit e com as condições em casa.
 
@@ -24,11 +30,15 @@ Na primeira experiência do My-co-Lab, o dia 0 marcou o início do registo na My
 
 ## 3. Escolher o momento da primeira colheita
 
-Olha para os chapéus maiores de perfil. Uma boa altura para colher é quando já abriram quase por completo e as bordas ainda estão ligeiramente curvadas. Segue a indicação do fabricante para retirar o cacho pela base. Pesa a colheita, se tiveres balança, e regista a data. [Cornell Small Farms · Harvesting, Cleaning & Storing Mushrooms](https://smallfarms.cornell.edu/resources/harvest-to-market-guide/post-harvesting-handling/).
+Usa os chapéus maiores como referência. Nos cogumelos jovens, a margem curva-se para baixo. À medida que o cacho amadurece, a margem aproxima-se da horizontal. **Colhe quando os primeiros chapéus estiverem quase planos**, antes de as margens começarem a virar para cima. Os chapéus do mesmo cacho podem ter tamanhos diferentes. [1, pp. 36 e 41; 2, pp. 85 e 100; 3, p. 80]
+
+Retira o **cacho inteiro pela base**, seguindo as instruções do teu kit. Borges descreve um corte rente ao saco com uma lâmina afiada. Pesa o cacho fresco e regista a data. Usa o mesmo critério de pesagem em cada colheita, por exemplo, sempre depois de retirar os restos de substrato da base. [2, pp. 85 e 100–101; 3, p. 80]
 
 ## 4. Acompanhar uma possível segunda frutificação
 
-Vê se o fabricante do teu kit indica como preparar o bloco depois da primeira colheita. Se voltares a usar o bloco, regista o que fizeste e em que data. Usa uma nova linha para os primeiros primórdios, outra para a colheita e anota o peso à parte. Assim consegues comparar o intervalo entre colheitas e o peso de cada uma.
+Depois da primeira colheita, o micélio pode continuar ativo e produzir outra vaga. O intervalo até à próxima vaga e o peso que podes colher variam com o kit e as condições de cultivo. Para o teu saco, segue as indicações do fabricante sobre o descanso e, se estiver prevista, a reidratação. [1, pp. 37–38; 2, pp. 85 e 100; 3, p. 80]
+
+Regista a data de cada cuidado, o aparecimento dos novos primórdios e o peso fresco da colheita. Assim podes comparar os teus ciclos e ver quanto tempo passou entre colheitas.
 
 ### Segunda colheita na MycoBox
 
@@ -52,14 +62,13 @@ No Projeto 1, o mesmo bloco voltou a frutificar. No timelapse, já se vê um peq
 
 ## Livros da bibliografia do My-co-Lab
 
-- **Nicola Krämer e Jolanda Englbrecht — *Pilze selbst anbauen: In Haus und Garten*.** O capítulo «Austernpilz» começa na p. 32. A secção «Anbau im Haus», na p. 33, é a leitura mais diretamente ligada ao cultivo em casa.
-- **Stefanie Goldscheider — *Speisepilze selbst anbauen: Für drinnen und draußen*.** Consultar o perfil do cogumelo-ostra e a secção de colheita.
-- **António Ferreira Borges — *Como produzir cogumelos*.** Consultar o capítulo sobre a produção de *Pleurotus* para aprofundar o cultivo.
+- **[1] Nicola Krämer e Jolanda Englbrecht.** *Pilze selbst anbauen: In Haus und Garten*. Ulmer. «Austernpilz» e «Pilze auf Fertigkulturen».
+- **[2] Stefanie Goldscheider.** *Speisepilze selbst anbauen: Für drinnen und draußen*. BLV. «Fertigkulturen», «Austernseitling» e «Ernte und Verarbeitung».
+- **[3] António Ferreira Borges.** *Como produzir cogumelos*. Litexa. «Pleurotus sp.», nas secções sobre frutificação e condições ambientais.
 
 ## Notas para fechar a edição
 
 - Confirmar o fabricante e o modelo usados no Projeto 1 com a embalagem ou o manual. Se o guia incluir instruções específicas desse kit, citar a versão do manual que as acompanha.
 - O [registo da primeira frutificação](../articles/primeira-frutificacao-cogumelo-ostra.md) confirma as três fotografias. Confirmar a data da primeira colheita e procurar o peso no registo original.
 - Confirmar o que se fez ao bloco entre a primeira e a segunda colheita.
-- Confirmar nos livros da bibliografia a passagem e a página que sustentam a indicação sobre a forma dos chapéus no momento da colheita.
 - Rever o texto em português e preparar as versões alemã e inglesa antes de paginar e verificar o PDF no telemóvel.
