@@ -50,9 +50,16 @@ No Projeto 1, o mesmo bloco voltou a frutificar. No timelapse, já se vê um peq
 | | Primórdios da segunda frutificação | | |
 | | Segunda colheita, se houver | | |
 
+## Livros da bibliografia do My-co-Lab
+
+- **Nicola Krämer e Jolanda Englbrecht — *Pilze selbst anbauen: In Haus und Garten*.** O capítulo «Austernpilz» começa na p. 32. A secção «Anbau im Haus», na p. 33, é a leitura mais diretamente ligada ao cultivo em casa.
+- **Stefanie Goldscheider — *Speisepilze selbst anbauen: Für drinnen und draußen*.** Consultar o perfil do cogumelo-ostra e a secção de colheita.
+- **António Ferreira Borges — *Como produzir cogumelos*.** Consultar o capítulo sobre a produção de *Pleurotus* para aprofundar o cultivo.
+
 ## Notas para fechar a edição
 
 - Confirmar o fabricante e o modelo usados no Projeto 1 com a embalagem ou o manual. Se o guia incluir instruções específicas desse kit, citar a versão do manual que as acompanha.
 - O [registo da primeira frutificação](../articles/primeira-frutificacao-cogumelo-ostra.md) confirma as três fotografias. Confirmar a data da primeira colheita e procurar o peso no registo original.
 - Confirmar o que se fez ao bloco entre a primeira e a segunda colheita.
+- Confirmar nos livros da bibliografia a passagem e a página que sustentam a indicação sobre a forma dos chapéus no momento da colheita.
 - Rever o texto em português e preparar as versões alemã e inglesa antes de paginar e verificar o PDF no telemóvel.
