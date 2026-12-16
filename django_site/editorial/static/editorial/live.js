@@ -7,6 +7,43 @@ let proximaConsultaFoto = 0;
 let ultimaResposta;
 let aConsultar = false;
 
+// A câmara pode continuar a atualizar mesmo quando os sensores param.
+const avisoLeitura = document.createElement("p");
+avisoLeitura.setAttribute("role", "status");
+avisoLeitura.hidden = true;
+avisoLeitura.style.cssText = "padding: .8rem 1rem; border-left: 4px solid #9d5b20; background: #fff3dc; color: #593514; border-radius: .35rem; line-height: 1.5";
+painel.before(avisoLeitura);
+
+function verificarLeitura() {
+    const idioma = document.documentElement.lang.toLowerCase().split("-")[0];
+    const mensagens = {
+        pt: ["Sem medições disponíveis.", "A hora da medição está no futuro. Verifica o relógio do dispositivo.",
+             "Última medição há {tempo}. Os valores apresentados podem já ter mudado."],
+        de: ["Keine Messdaten verfügbar.", "Die Messzeit liegt in der Zukunft. Bitte prüfe die Gerätezeit.",
+             "Letzte Messung vor {tempo}. Die angezeigten Werte können sich inzwischen geändert haben."],
+        en: ["No readings available.", "The reading is dated in the future. Check your device clock.",
+             "Last reading {tempo} ago. The values shown may have changed since then."],
+    };
+    const textos = mensagens[idioma] || mensagens.pt;
+    const hora = painel.querySelector(".live-interior time[datetime]")?.dateTime;
+    const idade = Date.now() - Date.parse(hora);
+    let mensagem = "";
+    if (!Number.isFinite(idade)) {
+        mensagem = textos[0];
+    } else if (idade < -120000) {
+        mensagem = textos[1];
+    } else if (idade >= 15 * 60000) {
+        const minutos = Math.floor(idade / 60000);
+        const horas = Math.floor(minutos / 60);
+        const tempo = (horas ? horas + " h " : "") + minutos % 60 + " min";
+        mensagem = textos[2].replace("{tempo}", tempo);
+    }
+    if (avisoLeitura.textContent !== mensagem) {
+        avisoLeitura.textContent = mensagem;
+        avisoLeitura.hidden = !mensagem;
+    }
+}
+
 function proximaFotografia() {
     return Number(painel.querySelector("[data-live-contador]").dataset.liveProxima) * 1000;
 }
@@ -16,6 +53,7 @@ function versaoFotografia() {
 }
 
 function atualizarContador() {
+    verificarLeitura();
     const contador = painel.querySelector("[data-live-contador]");
     const espera = painel.querySelector("[data-live-aguarda]");
     const segundos = Math.ceil((proximaFotografia() - Date.now()) / 1000);
