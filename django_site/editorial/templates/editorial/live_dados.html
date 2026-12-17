@@ -12,13 +12,13 @@
         {% get_current_language as idioma %}
         <p class="live-luz">
             {% if idioma|slice:":2" == "de" %}
-                <strong>Licht</strong> · 07:00–21:00 (Zürich)<br>
+                <strong>Licht</strong> · 06:00–20:00 (Zürich)<br>
                 {% if luz == "on" %}Relais eingeschaltet{% elif luz == "off" %}Relais ausgeschaltet{% else %}Kein aktuelles Signal{% endif %}
             {% elif idioma|slice:":2" == "en" %}
-                <strong>Lighting</strong> · 07:00–21:00 (Zurich)<br>
+                <strong>Lighting</strong> · 06:00–20:00 (Zurich)<br>
                 {% if luz == "on" %}Relay on{% elif luz == "off" %}Relay off{% else %}No recent signal{% endif %}
             {% else %}
-                <strong>Iluminação</strong> · 07:00–21:00 (Zurique)<br>
+                <strong>Iluminação</strong> · 06:00–20:00 (Zurique)<br>
                 {% if luz == "on" %}Relé ligado{% elif luz == "off" %}Relé desligado{% else %}Sem sinal recente{% endif %}
             {% endif %}
         </p>
