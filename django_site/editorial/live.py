@@ -151,12 +151,28 @@ def _funcionamento(db, colunas, inicio, fim):
     ]
 
 
+def estado_luz():
+    # O serviço de transferência pode copiar light.json ao lado de latest.jpg.
+    caminho = settings.MYCOLAB_LIVE_PHOTO.with_name("light.json")
+    try:
+        dados = json.loads(caminho.read_text(encoding="utf-8"))
+        estado = dados["light_on"]
+        instante = datetime.fromtimestamp(dados["timestamp"], tz=timezone.utc)
+        idade = (datetime.now(timezone.utc) - instante).total_seconds()
+        if type(estado) is bool and 0 <= idade <= 150:
+            return "on" if estado else "off"
+    except (KeyError, TypeError, ValueError, OverflowError, OSError):
+        pass
+    return "unknown"
+
+
 def estado_live():
     foto = ultima_fotografia()
     anterior = _penultima_fotografia(foto)
     fim = foto["capturada_em"] if foto else None
     proxima = fim + timedelta(seconds=settings.MYCOLAB_PHOTO_INTERVAL_SECONDS) if fim else None
     painel = {
+        "luz": estado_luz(),
         "foto": foto,
         "foto_anterior": anterior,
         "proxima_fotografia": proxima,
